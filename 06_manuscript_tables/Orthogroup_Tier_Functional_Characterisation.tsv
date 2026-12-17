@@ -1,0 +1,17 @@
+Dataset	Pangenome_Tier	Total_Orthogroups_or_Singletons	Functionally_Characterised	Characterised_Pct	Uncharacterised_Dark_Matter_Pct	PFAM_Orthogroups	CAZyme_Orthogroups	MEROPS_Protease_Orthogroups
+Dataset_1_SA_A_fumigatus	Strict_Core	8836	8836	100.0	0.0	8836	4219	3165
+Dataset_1_SA_A_fumigatus	Soft_Core	285	285	100.0	0.0	285	128	92
+Dataset_1_SA_A_fumigatus	Shell	728	713	97.94	2.06	703	182	113
+Dataset_1_SA_A_fumigatus	Cloud_Singleton	583	398	68.27	31.73	378	17	10
+Dataset_2_Global_A_fumigatus	Strict_Core	8029	8029	100.0	0.0	8029	5435	4275
+Dataset_2_Global_A_fumigatus	Soft_Core	733	733	100.0	0.0	733	487	391
+Dataset_2_Global_A_fumigatus	Shell	1561	1544	98.91	1.09	1538	568	410
+Dataset_2_Global_A_fumigatus	Cloud_Singleton	672	468	69.64	30.36	443	25	19
+Dataset_3_SA_Section_Nigri	Strict_Core	10037	10037	100.0	0.0	10037	3533	2593
+Dataset_3_SA_Section_Nigri	Soft_Core	233	233	100.0	0.0	233	64	53
+Dataset_3_SA_Section_Nigri	Shell	1682	1632	97.03	2.97	1618	266	207
+Dataset_3_SA_Section_Nigri	Cloud_Singleton	562	262	46.62	53.38	245	16	15
+Dataset_4_Combined_Section_Nigri	Strict_Core	8583	8583	100.0	0.0	8583	5525	4348
+Dataset_4_Combined_Section_Nigri	Soft_Core	1181	1181	100.0	0.0	1181	717	556
+Dataset_4_Combined_Section_Nigri	Shell	3617	3563	98.51	1.49	3548	1199	947
+Dataset_4_Combined_Section_Nigri	Cloud_Singleton	1408	915	64.99	35.01	868	57	36

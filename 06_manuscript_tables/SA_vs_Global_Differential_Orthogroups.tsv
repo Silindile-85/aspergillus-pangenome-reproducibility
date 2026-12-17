@@ -1,0 +1,571 @@
+Dataset	Orthogroup	Pangenome_Tier	SA_Present	Global_Present	Enriched_In	Fishers_P_Value	Gene_Symbols	Consensus_Product	PFAM_Domains	Candidate_Match
+Dataset_2_Global_A_fumigatus	OG0000031	Shell	11/13	3/11	South_Africa	0.01109	TIF32	eukaryotic translation initiation factor 3 subunit A; tRNA-Val	PF00096; PF00176;PF00271; PF00296	-
+Dataset_2_Global_A_fumigatus	OG0000099	Shell	12/13	5/11	South_Africa	0.02326	CFD1; NRC2; RPL35B	60S ribosomal protein L35B; cytosolic Fe-S cluster assembly factor cfd1; serine/threonine protein kinase, AGC	PF00023;PF12796;PF13606;PF13637; PF00069;PF07714; PF00083;PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009113	Shell	13/13	7/11	South_Africa	0.03106	BENA56; ERG10B; LSM3	Acetyl-CoA acetyltransferase erg10B, cytosolic; Tubulin beta chain; U4/U6-U5 snRNP complex subunit lsm3	PF00004;PF01434;PF17862;PF21232; PF00026; PF00091;PF03953;PF31485	-
+Dataset_2_Global_A_fumigatus	OG0009117	Shell	13/13	7/11	South_Africa	0.03106	RRD1	Serine/threonine-protein phosphatase 2A activator 1; tRNA-Ile	PF00023;PF00169;PF01237;PF12796;PF13606;PF13857; PF00069;PF08171;PF08311; PF00172;PF30880	-
+Dataset_2_Global_A_fumigatus	OG0009119	Shell	13/13	7/11	South_Africa	0.03106	-	Hypothetical protein	PF00069;PF07714; PF00107;PF08240; PF00135;PF07859;PF20434	-
+Dataset_2_Global_A_fumigatus	OG0009120	Shell	13/13	7/11	South_Africa	0.03106	AA13	Lytic polysaccharide monooxygenase aa13	PF00069;PF07714; PF00106;PF13561; PF00400	-
+Dataset_2_Global_A_fumigatus	OG0009121	Shell	13/13	7/11	South_Africa	0.03106	CRH1	transglycosylase	PF00069;PF07714; PF00070;PF01593;PF13450; PF00076;PF02136	-
+Dataset_2_Global_A_fumigatus	OG0009122	Shell	13/13	7/11	South_Africa	0.03106	MDM12	Mitochondrial distribution and morphology protein 12; tRNA-Met	PF00069;PF07714; PF00096; PF00134;PF37974	-
+Dataset_2_Global_A_fumigatus	OG0009123	Shell	13/13	7/11	South_Africa	0.03106	SPC24; SSB1	Heat shock protein ssb1; kinetochore-associated Ndc80 complex subunit spc24; tRNA-Glu	PF00012;PF06723; PF00092;PF08487;PF13519;PF13757;PF13768;PF47660; PF00628;PF10513;PF13771;PF13831;PF13832;PF38023	-
+Dataset_2_Global_A_fumigatus	OG0009126	Shell	13/13	7/11	South_Africa	0.03106	ARG1; DOP1; HSV2	Endosome to Golgi transport protein; Phosphatidylinositol 3,5-bisphosphate-binding protein; argininosuccinate synthetase	PF00106;PF00550;PF08659; PF00285; PF00326;PF32063	-
+Dataset_2_Global_A_fumigatus	OG0009129	Shell	13/13	7/11	South_Africa	0.03106	ADE13; MEF2; MKK2	Ribosome-releasing factor 2, mitochondrial; adenylosuccinase ade13; cell separation during budding	PF00004;PF01426;PF13191;PF13401;PF21312;PF22606; PF00004;PF07724;PF07728;PF16450; PF00009;PF03144;PF14492;PF22042	-
+Dataset_2_Global_A_fumigatus	OG0009130	Shell	13/13	7/11	South_Africa	0.03106	ATG1	Serine/threonine-protein kinase	PF00067; PF00069;PF07714;PF12063;PF21127; PF00083;PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009134	Shell	13/13	7/11	South_Africa	0.03106	FIS1	Mitochondrial fission 1 protein; tRNA-Glu	PF00069;PF07714; PF00106;PF01370;PF08659;PF13561; PF00271;PF12513;PF18147;PF22527	-
+Dataset_2_Global_A_fumigatus	OG0009135	Shell	13/13	7/11	South_Africa	0.03106	CCR4; PRT1	Glucose-repressible alcohol dehydrogenase transcriptional effector; Translation initiation factor 3 subunit b; tRNA-Pro	PF00076;PF00400;PF08662; PF00171; PF00378	-
+Dataset_2_Global_A_fumigatus	OG0009136	Shell	13/13	7/11	South_Africa	0.03106	RRP36	rRNA bioproteinsis protein rrp36	PF00096;PF04082;PF31024; PF00270;PF00271;PF05773;PF07717;PF21010;PF24385;PF26026;PF27606; PF00581	-
+Dataset_2_Global_A_fumigatus	OG0009140	Shell	13/13	7/11	South_Africa	0.03106	-	Hypothetical protein	PF00025;PF00071;PF08477; PF00067; PF00083;PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009143	Shell	13/13	7/11	South_Africa	0.03106	DCL2; SIT2; SMD3	Dicer-like protein 2; Siderochrome iron transporter 2; small nuclear ribonucleoprotein Sm D3	PF00172;PF04082; PF00202; PF00270;PF00271;PF00636;PF03368;PF04851;PF14622	-
+Dataset_2_Global_A_fumigatus	OG0009145	Shell	13/13	7/11	South_Africa	0.03106	ARG2; ATP9; ERG5	ATPase complex subunit 9; Amino-acid acetyltransferase, mitochondrial; RNA polymerase C-22 sterol desaturase	PF00067; PF00083;PF07690; PF00137	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_2_Global_A_fumigatus	OG0009146	Shell	13/13	7/11	South_Africa	0.03106	GAR1_2; YCF1	ATP-binding cassette glutathione S-conjugate transporter ycf1; H/ACA snoRNP pseudouridylase subunit; tRNA-Phe	PF00005;PF00664; PF00069;PF07714; PF00083;PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009147	Shell	13/13	7/11	South_Africa	0.03106	RAB6A; SPB1; VRTR1	AdoMet-dependent rRNA methyltransferase spb1; Ras-related protein Rab-6A; Transcription factor vrtR1	PF00009;PF00025;PF00071;PF01926;PF08477; PF00069;PF00498;PF07714; PF00155	-
+Dataset_2_Global_A_fumigatus	OG0009156	Shell	13/13	7/11	South_Africa	0.03106	ARG2; SLT11; SUP35	Amino-acid acetyltransferase, mitochondrial; Pre-mRNA-splicing factor slt11; translation termination factor GTPase eRF3	PF00009;PF03143;PF03144;PF22594; PF00076;PF21369; PF00187;PF00704;PF26794;PF30526;PF30529	-
+Dataset_2_Global_A_fumigatus	OG0009158	Shell	13/13	7/11	South_Africa	0.03106	-	tRNA-Gly	PF00180; PF00350;PF01031; PF00709	-
+Dataset_2_Global_A_fumigatus	OG0009159	Shell	13/13	7/11	South_Africa	0.03106	CCT1; CYN1	Cyanate hydratase; T-complex protein 1 subunit alpha; tRNA-Gly	PF00072;PF00512;PF00989;PF02518;PF08448;PF13426; PF00106;PF08659; PF00118	-
+Dataset_2_Global_A_fumigatus	OG0009160	Shell	13/13	7/11	South_Africa	0.03106	BNA11; CTF1ALPHA; RAC1	3-hydroxyanthranilate 3,4-dioxygenase 1; Cutinase transcription factor 1 alpha; Rho GTPase protein rac1	PF00004;PF08740;PF25426; PF00005;PF01061; PF00067	-
+Dataset_2_Global_A_fumigatus	OG0009161	Shell	13/13	7/11	South_Africa	0.03106	BUD32; SLX1	Slx4p interacting protein; serine/threonine-protein kinase bud32	PF00018;PF07653;PF14604;PF38290; PF00069;PF07714; PF00083	-
+Dataset_2_Global_A_fumigatus	OG0009162	Shell	13/13	7/11	South_Africa	0.03106	DBP9	ATP-dependent DNA/RNA helicase; tRNA-Ser	PF00083;PF07690; PF00106;PF08659;PF13561; PF00155	-
+Dataset_2_Global_A_fumigatus	OG0009165	Shell	13/13	7/11	South_Africa	0.03106	PNO1	pre-rRNA-processing protein pno1	PF00013; PF00561;PF08386;PF12697; PF00899;PF08825	-
+Dataset_2_Global_A_fumigatus	OG0009166	Shell	13/13	7/11	South_Africa	0.03106	PMM1; SU2; SVF1	Eukaryotic peptide chain release factor subunit 1; Phosphomannomutase 1; Putative cell survival pathways protein	PF00005;PF01061; PF00011; PF00067	-
+Dataset_2_Global_A_fumigatus	OG0009167	Shell	13/13	7/11	South_Africa	0.03106	ALB1; ARP2_2; GAP2	Actin-related protein 2; DNA polymerase epsilon catalytic subunit; amino acid permease	PF00023;PF00169;PF01237;PF12796;PF13606;PF13857; PF00069;PF07714; PF00106;PF08659;PF13561;PF23441	DHN_Melanin_Conidial_Pigment
+Dataset_2_Global_A_fumigatus	OG0009169	Shell	13/13	7/11	South_Africa	0.03106	RPB2	DNA-dependent RNA polymerase II; tRNA-Cys	PF00076;PF00641;PF00929; PF00106;PF01370;PF08659;PF13561;PF23441; PF00132;PF00483;PF12804;PF25087	-
+Dataset_2_Global_A_fumigatus	OG0009170	Shell	13/13	7/11	South_Africa	0.03106	ATM1; PRE6	Iron-sulfur clusters transporter atm1, mitochondrial; Proteasome subunit alpha type-4; tRNA-Ile	PF00005;PF00664; PF00018;PF00241;PF07653;PF14604; PF00067	-
+Dataset_2_Global_A_fumigatus	OG0009174	Shell	13/13	7/11	South_Africa	0.03106	COG6; HMG1; MRE11	3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase isozyme; 60S ribosomal protein L9B; Golgi transport complex subunit 6	PF00023;PF12796;PF13606;PF13637; PF00069;PF07714; PF00070;PF02852;PF07992;PF13738	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_2_Global_A_fumigatus	OG0009175	Shell	13/13	7/11	South_Africa	0.03106	PYR2; UTP25	Tyrosine-protein phosphatase corkscrew; rRNA-binding ribosome biosynthesis protein utp25	PF00023;PF12796;PF13606;PF13637;PF13857; PF00069;PF00400;PF07714;PF22956; PF00109;PF00550;PF00698;PF02801;PF08659;PF14765;PF16197;PF21089;PF22621	-
+Dataset_2_Global_A_fumigatus	OG0009176	Shell	13/13	7/11	South_Africa	0.03106	-	tRNA-Pro	PF00005;PF00664;PF24357; PF00097;PF00628;PF13639; PF00106;PF00109;PF00550;PF00698;PF02801;PF08240;PF08659;PF13602;PF14765;PF16197;PF21089;PF23114	-
+Dataset_2_Global_A_fumigatus	OG0009180	Shell	8/13	11/11	Global	0.04115	GCS1; LAP1; MCM7	ADP-ribosylation factor GTPase-activating protein gcs1; Leucine aminopeptidase 1; Mcm2-7 hexameric complex component	PF00175;PF00970; PF00291; PF00493;PF07728;PF14551;PF17207;PF17855;PF24901	-
+Dataset_2_Global_A_fumigatus	OG0009182	Shell	13/13	6/11	South_Africa	0.01087	ALB1; GPA2; ISY1	60S ribosomal protein L15; Guanine nucleotide-binding protein alpha-2 subunit; NineTeen Complex (NTC) component	PF00025;PF00503; PF00098; PF00106;PF13561	DHN_Melanin_Conidial_Pigment
+Dataset_2_Global_A_fumigatus	OG0009197	Shell	13/13	6/11	South_Africa	0.01087	HELB3; PEX6	Cytochrome P450 monooxygenase helB3; peroxisomal assembly protein	PF00004;PF23120;PF23315; PF00005; PF00067	-
+Dataset_2_Global_A_fumigatus	OG0009198	Shell	13/13	6/11	South_Africa	0.01087	DYS1; ERG13A	Deoxyhypusine synthase; Hydroxymethylglutaryl-CoA synthase erg13A; tRNA-Arg	PF00069;PF07714; PF00106;PF08659; PF00107;PF08240	-
+Dataset_2_Global_A_fumigatus	OG0009199	Shell	13/13	6/11	South_Africa	0.01087	ATG3; DBP5; GEL4	E2-like enzyme; RNA helicase required for poly(A+) mRNA export; Ubiquitin-like protein MDY2	PF00250; PF00270;PF00271; PF00514;PF04826	-
+Dataset_2_Global_A_fumigatus	OG0009201	Shell	13/13	6/11	South_Africa	0.01087	ERG20; ROK1	Farnesyl pyrophosphate synthetase; RNA-dependent ATPase rok1; tRNA-Thr	PF00025;PF00071;PF08477; PF00173; PF00225;PF16796	-
+Dataset_2_Global_A_fumigatus	OG0009202	Shell	13/13	6/11	South_Africa	0.01087	GGS1; RPC2; RPS5	DNA-directed RNA polymerase III subunit; Protein phosphatase 1 regulatory subunit sds22; geranylgeranyl diphosphate synthase 1	PF00023;PF12796;PF13606;PF13637; PF00134;PF02984; PF00172	-
+Dataset_2_Global_A_fumigatus	OG0009204	Shell	13/13	6/11	South_Africa	0.01087	AGNR1; FAS1; NMT1_1	Monooxygenase AgnR1; beta subunit of fatty acid synthetase; ferrioxamine B transporter	PF00044;PF02800; PF00172;PF04082; PF00400;PF00646;PF12937	-
+Dataset_2_Global_A_fumigatus	OG0009207	Shell	13/13	6/11	South_Africa	0.01087	NTE1; PYR4	Dihydroorotate dehydrogenase (fumarate); phosphatidylcholine and lysophosphatidylcholine phospholipase	PF00004;PF22942;PF23232; PF00027;PF01734;PF24179; PF00108;PF02803	-
+Dataset_2_Global_A_fumigatus	OG0009210	Shell	13/13	6/11	South_Africa	0.01087	FAEB1; RPS12	40S ribosomal protein S12; Feruloyl esterase B-1	PF00043;PF14497; PF00096;PF12874;PF13894;PF13912; PF00170	-
+Dataset_2_Global_A_fumigatus	OG0009213	Shell	13/13	6/11	South_Africa	0.01087	NRPS1; SEC11; TPK2	Signal peptidase complex catalytic subunit; Trichosetin synthetase PKS-nrps1; cAMP-dependent protein kinase catalytic subunit	PF00067; PF00324;PF13520; PF00400	-
+Dataset_2_Global_A_fumigatus	OG0009220	Shell	13/13	6/11	South_Africa	0.01087	AIM24_2; CLA4; GFA1	Altered inheritance of mitochondria protein 24, mitochondrial; Lysophospholipase 1; Protein kinase	PF00023;PF12796; PF00067; PF00152;PF01336	-
+Dataset_2_Global_A_fumigatus	OG0009225	Shell	13/13	6/11	South_Africa	0.01087	FST1; TAH18	Fungal specific transcription factor; NAPDH-dependent diflavin reductase	PF00076; PF00083;PF07690; PF00175;PF00258;PF00667	-
+Dataset_2_Global_A_fumigatus	OG0009226	Shell	13/13	6/11	South_Africa	0.01087	GSY1; RRD1; VMA2	Serine/threonine-protein phosphatase 2A activator 1; Vacuolar ATP synthase subunit B; glycogen synthase isoform 1	PF00006;PF22919; PF00026;PF14543; PF00520;PF23190;PF23317	-
+Dataset_2_Global_A_fumigatus	OG0009229	Shell	13/13	5/11	South_Africa	0.00343	NCS6; RAD5	DNA helicase rad5; nucleotidyltransferase	PF00069;PF07714; PF00069;PF07714;PF32622; PF00173	-
+Dataset_2_Global_A_fumigatus	OG0009232	Shell	13/13	5/11	South_Africa	0.00343	ADE17; GNPDA1; INO80	3,4-dihydroxy 2-butanone 4-phosphate synthase; Glucosamine-6-phosphate isomerase 1; Putative DNA helicase ino80	PF00069;PF07714; PF00117; PF00176;PF00271;PF04851;PF13892	-
+Dataset_2_Global_A_fumigatus	OG0009233	Shell	7/13	11/11	Global	0.01618	RPL15	60S ribosomal protein L15	PF00069; PF00224;PF02887; PF00534;PF13439;PF13579;PF13692;PF20706	-
+Dataset_2_Global_A_fumigatus	OG0009242	Shell	13/13	5/11	South_Africa	0.00343	PYR2; RBX1	RING-box protein 1; Tyrosine-protein phosphatase corkscrew	PF00109;PF00550;PF00698;PF02801;PF08659;PF14765;PF16197;PF21089;PF22621; PF00293; PF00300	-
+Dataset_2_Global_A_fumigatus	OG0009243	Shell	13/13	5/11	South_Africa	0.00343	ERG3A; HSP98	Delta(7)-sterol 5(6)-desaturas erg3A; Heat shock protein hsp98	PF00004;PF00158;PF02861;PF07724;PF07728;PF10431;PF17871;PF23569; PF00010; PF00023;PF12796;PF13606;PF13637;PF13857	-
+Dataset_2_Global_A_fumigatus	OG0009244	Shell	12/13	5/11	South_Africa	0.02326	-	Hypothetical protein	PF00106; PF00891;PF08100; PF01183	-
+Dataset_2_Global_A_fumigatus	OG0009251	Shell	13/13	5/11	South_Africa	0.00343	ARP6; SPE3	Actin-related protein 6; putrescine aminopropyltransferase	PF00005;PF01061;PF06422; PF00022; PF00069;PF07714	-
+Dataset_2_Global_A_fumigatus	OG0009259	Shell	13/13	5/11	South_Africa	0.00343	-	Hypothetical protein	PF00083;PF07690; PF00122;PF12409; PF00172;PF04082	-
+Dataset_2_Global_A_fumigatus	OG0009265	Shell	13/13	4/11	South_Africa	0.00095	FSL1; SRB4; TIF32	Fusarielin synthase fsl1; RNA polymerase II mediator complex subunit; eukaryotic translation initiation factor 3 subunit A	PF00069;PF07714; PF00107;PF08240;PF16912; PF00109;PF02801	-
+Dataset_2_Global_A_fumigatus	OG0009274	Shell	13/13	5/11	South_Africa	0.00343	CDC4; VMA21	SCF ubiquitin ligase complex subunit cdc4; vacuolar ATPase assembly integral membrane protein vma21	PF00005;PF00664; PF00378;PF16113; PF01112	-
+Dataset_2_Global_A_fumigatus	OG0009275	Shell	13/13	5/11	South_Africa	0.00343	MEF2; ROT1; UBX1	Reversal of tor2 lethality; Ribosome-releasing factor 2, mitochondrial; UBX domain-containing protein 1	PF00005;PF01061; PF00009;PF03144;PF14492;PF22042; PF00083;PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009289	Shell	6/13	11/11	Global	0.00591	-	Hypothetical protein	PF00022; PF00152; PF00561;PF12146;PF12697	-
+Dataset_2_Global_A_fumigatus	OG0009291	Shell	12/13	5/11	South_Africa	0.02326	MRPL12; RSM19	Ribosomal protein; mitochondrial ribosomal small subunit component	PF00043;PF13417;PF22041; PF00203; PF00542;PF16320	-
+Dataset_2_Global_A_fumigatus	OG0009292	Shell	13/13	4/11	South_Africa	0.00095	-	tRNA-Ser	PF00069;PF07714; PF00080;PF00403;PF37542; PF00097;PF12678;PF13445;PF13639;PF13923;PF17123	-
+Dataset_2_Global_A_fumigatus	OG0009295	Shell	12/13	5/11	South_Africa	0.02326	SLX4; TIM50	5'-flap endonuclease; mitochondrial inner membrane protein required for protein import	PF00004;PF08740;PF25426; PF00109;PF00550;PF00698;PF02801;PF16073; PF00172;PF04082	-
+Dataset_2_Global_A_fumigatus	OG0009300	Shell	6/13	11/11	Global	0.00591	MRS2; SOH1; STE20	magnesium ion transporter; signal transducing kinase of the PAK; suppressor of hpr1	PF00069;PF00786;PF07714; PF00069;PF07714; PF00070;PF01593;PF13450	-
+Dataset_2_Global_A_fumigatus	OG0009304	Shell	13/13	4/11	South_Africa	0.00095	TCA9	Succinate--CoA ligase [ADP-forming] subunit beta, mitochondrial	PF00005;PF01061;PF06422;PF12698;PF14510; PF00069;PF07714; PF00394;PF07731;PF07732	-
+Dataset_2_Global_A_fumigatus	OG0009308	Shell	13/13	4/11	South_Africa	0.00095	ALG8; PYR7_1	CTP synthase; glycosyl transferase	PF00106;PF08659;PF13561; PF00703;PF17786;PF22666; PF01092	-
+Dataset_2_Global_A_fumigatus	OG0009320	Shell	12/13	5/11	South_Africa	0.02326	CCT3	T-complex protein 1 subunit gamma	PF00109;PF00550;PF00698;PF01370;PF02801;PF07993; PF00118; PF00226	-
+Dataset_2_Global_A_fumigatus	OG0009321	Shell	12/13	5/11	South_Africa	0.02326	HSP30	heat shock protein	PF00011; PF00023;PF03009;PF12796;PF13637;PF13857;PF25329; PF00179	-
+Dataset_2_Global_A_fumigatus	OG0009322	Shell	12/13	5/11	South_Africa	0.02326	PMM1	Phosphomannomutase 1	PF00172; PF00172;PF11951; PF00176;PF00270;PF00271;PF04851	-
+Dataset_2_Global_A_fumigatus	OG0009323	Shell	12/13	5/11	South_Africa	0.02326	ARP3	Actin-related protein 3	PF00022; PF00097;PF00176;PF00271;PF12222;PF13639;PF13920;PF13923;PF25156;PF26021; PF00406;PF13207;PF13238	-
+Dataset_2_Global_A_fumigatus	OG0009324	Shell	12/13	5/11	South_Africa	0.02326	GPI14; LXR1	GPI mannosyltransferase 1; L-xylulose reductase	PF00076; PF00106;PF08659;PF13561; PF00153	-
+Dataset_2_Global_A_fumigatus	OG0009325	Shell	12/13	5/11	South_Africa	0.02326	ILV2; SMG1	Acetolactate synthase, mitochondrial; Serine/threonine-protein kinase smg1	PF00097;PF13445;PF13639;PF13923;PF17123; PF00172;PF04082; PF00333;PF03719	-
+Dataset_2_Global_A_fumigatus	OG0009328	Shell	12/13	4/11	South_Africa	0.00781	-	Hypothetical protein	PF00172;PF04082; PF01070; PF05742	-
+Dataset_2_Global_A_fumigatus	OG0009329	Shell	13/13	3/11	South_Africa	0.00022	APT1; NMT1_2	adenine phosphoribosyltransferase; glycylpeptide N-tetradecanoyltransferase	PF00023;PF12796;PF13606;PF13637;PF13857; PF00096;PF12874;PF13894;PF13912; PF00150;PF00734;PF26410	-
+Dataset_2_Global_A_fumigatus	OG0009330	Shell	13/13	3/11	South_Africa	0.00022	SPN4	Septin spn4	PF00069;PF07714;PF16797; PF00172; PF00291	-
+Dataset_2_Global_A_fumigatus	OG0009346	Shell	12/13	4/11	South_Africa	0.00781	UBC2	Ubiquitin-conjugating enzyme E2 2	PF00179; PF00202;PF13500; PF00352	-
+Dataset_2_Global_A_fumigatus	OG0009347	Shell	13/13	3/11	South_Africa	0.00022	-	Hypothetical protein	PF00004;PF02190;PF05362;PF07728;PF13541;PF22667; PF00018;PF00241;PF07653;PF14604; PF00324;PF13520	-
+Dataset_2_Global_A_fumigatus	OG0009351	Shell	6/13	10/11	Global	0.03347	SDS22	Protein phosphatase 1 regulatory subunit sds22	PF00069;PF38117; PF00083;PF07690; PF00275;PF01202;PF01487;PF01761;PF08501;PF24621	-
+Dataset_2_Global_A_fumigatus	OG0009352	Shell	3/13	8/11	Global	0.03773	CCT1	T-complex protein 1 subunit alpha	PF00018;PF00169;PF07647;PF07653;PF14604;PF30784; PF00106;PF08659;PF13561; PF00117;PF00425;PF07722	-
+Dataset_2_Global_A_fumigatus	OG0009353	Shell	13/13	3/11	South_Africa	0.00022	AMT1; ERG6; MED6	Delta(24)-sterol C-methyltransferase; Mediator of RNA polymerase II transcription subunit 6; RNA polymerase III subunit C82	PF00069;PF07714; PF00091; PF00107;PF08240;PF13602	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_2_Global_A_fumigatus	OG0009356	Shell	5/13	11/11	Global	0.00197	GEL1; MVP1; RPL38	60S ribosomal protein L38; Sorting nexin mvp1; beta-glucanosyltransferase	PF00018;PF03114;PF07653;PF14604; PF00106;PF08659;PF13561; PF00169;PF15406	-
+Dataset_2_Global_A_fumigatus	OG0009357	Shell	12/13	4/11	South_Africa	0.00781	-	Hypothetical protein	PF00226;PF00684;PF01556; PF00250; PF00501;PF13193	-
+Dataset_2_Global_A_fumigatus	OG0009358	Shell	13/13	3/11	South_Africa	0.00022	LXR1; NDK1	L-xylulose reductase; nucleoside diphosphate kinase; tRNA-Arg	PF00076;PF00172;PF04082;PF53409; PF00106;PF08659;PF13561; PF00128;PF00686;PF09260	-
+Dataset_2_Global_A_fumigatus	OG0009359	Shell	6/13	10/11	Global	0.03347	GLT1; RHP51	RecA recombinase Rhp51; glutamate synthase [NADH]; tRNA-Ala	PF00070;PF00310;PF01493;PF01645;PF04898;PF07992;PF13450;PF14691; PF00076; PF00106;PF13561	-
+Dataset_2_Global_A_fumigatus	OG0009360	Shell	12/13	4/11	South_Africa	0.00781	PMM1	Phosphomannomutase 1	PF00102; PF00107;PF08240; PF00172	-
+Dataset_2_Global_A_fumigatus	OG0009363	Shell	6/13	10/11	Global	0.03347	RPS8A; STU1	ribosomal protein S8A; suppressor of tub2 mutation	PF00107;PF08240; PF00294; PF01201	-
+Dataset_2_Global_A_fumigatus	OG0009371	Shell	13/13	2/11	South_Africa	4e-05	LEU2B; SUP35	3-isopropylmalate dehydrogenase B; translation termination factor GTPase eRF3	PF00009;PF03143;PF03144;PF22594; PF00172;PF04082; PF00180	-
+Dataset_2_Global_A_fumigatus	OG0009375	Shell	13/13	2/11	South_Africa	4e-05	ALG10	glucosyltransferase	PF00069;PF00400;PF07714;PF22956; PF00153; PF00903	-
+Dataset_2_Global_A_fumigatus	OG0009376	Shell	13/13	2/11	South_Africa	4e-05	-	Hypothetical protein	PF00083;PF07690; PF00454;PF00613;PF00792; PF00734;PF01083	-
+Dataset_2_Global_A_fumigatus	OG0009381	Shell	13/13	2/11	South_Africa	4e-05	DBP2	ATP-dependent RNA helicase dbp2	PF00096;PF04082;PF31024; PF00270;PF00271; PF00293	-
+Dataset_2_Global_A_fumigatus	OG0009387	Shell	13/13	2/11	South_Africa	4e-05	-	tRNA-Arg; tRNA-Gly	PF00172; PF00172;PF04082;PF53409;PF54298; PF00350;PF01031	-
+Dataset_2_Global_A_fumigatus	OG0009392	Shell	13/13	2/11	South_Africa	4e-05	AIM24_2; SET1	Altered inheritance of mitochondria protein 24, mitochondrial; histone methyltransferase set1; tRNA-Tyr	PF00227; PF00232; PF00320;PF00989;PF08447;PF53470	-
+Dataset_2_Global_A_fumigatus	OG0009395	Shell	5/13	10/11	Global	0.01306	-	tRNA-Gly	PF00067; PF00109;PF00550;PF00698;PF02801;PF16073;PF16197;PF22336;PF22621; PF00348;PF19086	-
+Dataset_2_Global_A_fumigatus	OG0009398	Shell	13/13	1/11	South_Africa	1e-05	-	Hypothetical protein	PF00349;PF03727; PF00466;PF17777; PF00534;PF13439;PF13579;PF13692;PF20706	-
+Dataset_2_Global_A_fumigatus	OG0009401	Shell	5/13	9/11	Global	0.04718	EGD2; SLU7; SUN1	GAL4 enhancer protein; Secreted beta-glucosidase sun1; mRNA splicing protein	PF00240;PF00627;PF09280;PF11976; PF00330;PF00694; PF00610;PF00611;PF00620	-
+Dataset_2_Global_A_fumigatus	OG0009405	Shell	12/13	2/11	South_Africa	0.00052	-	tRNA-Arg	PF00027; PF00067; PF00091;PF03953;PF31485	-
+Dataset_2_Global_A_fumigatus	OG0009406	Shell	12/13	2/11	South_Africa	0.00052	HSP88; PEP2; RPC82	Heat shock protein hsp88; RNA polymerase III subunit C82; RuvB ATP-dependent DNA helicase pontin	PF00012;PF06723; PF00026; PF00069;PF07714	-
+Dataset_2_Global_A_fumigatus	OG0009408	Shell	13/13	1/11	South_Africa	1e-05	COT3; RPL26A	60S ribosomal protein L26A; Elongation factor 2	PF00009;PF00679;PF03144;PF03764;PF14492;PF22042; PF00056;PF02866; PF00070;PF00581;PF02852;PF07992	-
+Dataset_2_Global_A_fumigatus	OG0009409	Shell	13/13	1/11	South_Africa	1e-05	RPB2; SAC6	DNA-dependent RNA polymerase II; Fimbrin, actin-bundling protein	PF00307;PF13499; PF00562;PF04560;PF04561;PF04563;PF04565;PF04566;PF04567; PF00583;PF13508	-
+Dataset_2_Global_A_fumigatus	OG0009411	Shell	13/13	1/11	South_Africa	1e-05	LCB2; MNT1	Glycolipid 2-alpha-mannosyltransferase 1; serine palmitoyltransferase component	PF00025;PF00071;PF01926;PF08477; PF00155; PF00481	-
+Dataset_2_Global_A_fumigatus	OG0009412	Shell	12/13	2/11	South_Africa	0.00052	-	Hypothetical protein	PF00165;PF02805; PF00172;PF04082; PF01467	-
+Dataset_2_Global_A_fumigatus	OG0009413	Shell	13/13	1/11	South_Africa	1e-05	CRH3; SHO1	Crh-like protein 3; Transmembrane osmosensor	PF00018;PF07653;PF53429; PF00085; PF00106;PF08659;PF13561;PF23441	-
+Dataset_2_Global_A_fumigatus	OG0009426	Shell	13/13	1/11	South_Africa	1e-05	-	Hypothetical protein	PF00069;PF07714; PF00171; PF00545	-
+Dataset_2_Global_A_fumigatus	OG0009428	Shell	13/13	1/11	South_Africa	1e-05	MRI1; RPL24; SLX1	60S ribosomal protein L24; S-methyl-5-thioribose-1-phosphate isomerase; Slx4p interacting protein	PF00106;PF01370;PF08659;PF13561;PF23441; PF00350;PF01031; PF00561;PF12146;PF12697	-
+Dataset_2_Global_A_fumigatus	OG0009429	Shell	13/13	1/11	South_Africa	1e-05	EXO84; PUP1; VMA3	H(+)-transporting V0 sector ATPase subunit c; exocyst complex component exo84; proteasome core particle subunit beta 2	PF00107; PF00137; PF00172	-
+Dataset_2_Global_A_fumigatus	OG0009432	Shell	11/13	3/11	South_Africa	0.01109	HIR1; TRM61	HIR complex subunit; tRNA (adenine-N(1)-)-methyltransferase catalytic subunit trm61	PF00113;PF03952; PF00400;PF07569;PF09453;PF24105; PF00428;PF00466;PF17777	-
+Dataset_2_Global_A_fumigatus	OG0009433	Shell	5/13	9/11	Global	0.04718	-	Hypothetical protein	PF00107;PF08240;PF13602; PF00128; PF00171	-
+Dataset_2_Global_A_fumigatus	OG0009438	Shell	13/13	1/11	South_Africa	1e-05	URA5	orotate phosphoribosyltransferase	PF00069;PF06479;PF07714; PF00083;PF07690; PF00156	-
+Dataset_2_Global_A_fumigatus	OG0009439	Shell	11/13	3/11	South_Africa	0.01109	BRO1; HELB3; RBM8A	Cytochrome P450 monooxygenase helB3; RNA-binding protein 8A; bck1-like resistance to osmotic shock	PF00043;PF02798;PF13409;PF13417;PF14497; PF00067; PF00076	-
+Dataset_2_Global_A_fumigatus	OG0009441	Shell	4/13	10/11	Global	0.00453	CBP4	assembly factor cbp4; tRNA-Ser	PF00011; PF00106;PF13561; PF00108;PF02803	-
+Dataset_2_Global_A_fumigatus	OG0009456	Shell	12/13	1/11	South_Africa	9e-05	FAEB1; NRPS8_3	Feruloyl esterase B-1; Nonribosomal peptide synthetase 8	PF00070;PF07992; PF00106;PF13561; PF00994;PF24102	-
+Dataset_2_Global_A_fumigatus	OG0009457	Shell	10/13	3/11	South_Africa	0.03773	SUN1	Secreted beta-glucosidase sun1	PF00083;PF07690; PF00339;PF02752; PF01423	-
+Dataset_2_Global_A_fumigatus	OG0009458	Shell	3/13	10/11	Global	0.00135	CCT1; GET1; RPT1	26S proteasome regulatory subunit 7; GET complex subunit get1; Sorting nexin-3	PF00004;PF17862;PF21236; PF00118; PF00787	-
+Dataset_2_Global_A_fumigatus	OG0009459	Shell	12/13	1/11	South_Africa	9e-05	TMP1	Thymidylate synthase	PF00150; PF00303; PF00581	-
+Dataset_2_Global_A_fumigatus	OG0009475	Shell	12/13	1/11	South_Africa	9e-05	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637; PF00096;PF12874; PF00171	-
+Dataset_2_Global_A_fumigatus	OG0009485	Shell	12/13	1/11	South_Africa	9e-05	MST7	Mitogen-activated protein kinase kinae mst7; tRNA-Glu	PF00069;PF07714; PF00097;PF13920; PF01265	-
+Dataset_2_Global_A_fumigatus	OG0009487	Shell	13/13	0/11	South_Africa	0.0	GCH1_2; NRC2	GTP cyclohydrolase 1; serine/threonine protein kinase, AGC	PF00063;PF00612;PF01843; PF00069;PF07714; PF00153	-
+Dataset_2_Global_A_fumigatus	OG0009488	Shell	13/13	0/11	South_Africa	0.0	NRPS8_1; YOS9	Nonribosomal peptide synthetase 8; Protein OS-9	PF00501;PF00550;PF00668; PF01073;PF01370;PF04321; PF01565;PF04030	-
+Dataset_2_Global_A_fumigatus	OG0009492	Shell	11/13	1/11	South_Africa	0.00064	GPI11; IML1	Glycosylphosphatidylinositol (GPI) anchor assembly protein; vacuolar membrane-associated protein iml1	PF00152; PF00610;PF12257;PF19418;PF24438;PF29595;PF33103; PF00722	-
+Dataset_2_Global_A_fumigatus	OG0009495	Shell	2/13	10/11	Global	0.00064	-	Hypothetical protein	PF00069;PF07714; PF00128; PF00172	-
+Dataset_2_Global_A_fumigatus	OG0009497	Shell	11/13	1/11	South_Africa	0.00064	MUS18	UV-damage endonuclease; tRNA-Cys	PF00928; PF01417; PF02872	-
+Dataset_2_Global_A_fumigatus	OG0009512	Shell	2/13	7/11	Global	0.03274	CBR1; GFA1	NADH-cytochrome b5 reductase; glutamine--fructose-6-phosphate transaminase (isomerizing)	PF00070;PF00355;PF07992;PF14759; PF00175;PF00970; PF00179	-
+Dataset_2_Global_A_fumigatus	OG0009514	Shell	2/13	7/11	Global	0.03274	-	tRNA-Val	PF00009;PF00025;PF00071;PF08477; PF00248; PF00464	-
+Dataset_2_Global_A_fumigatus	OG0009521	Shell	3/13	9/11	Global	0.01228	ERG5; GPI10; NOG2	GTPase required for pre-60S ribosomal subunit nuclear export and maturation; RNA polymerase C-22 sterol desaturase; glycosylphosphatidylinositol anchor biosynthesis	PF00067; PF00120;PF04909; PF00324;PF13520	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_2_Global_A_fumigatus	OG0009522	Shell	11/13	1/11	South_Africa	0.00064	RSM19	mitochondrial ribosomal small subunit component	PF00025;PF00071;PF01926;PF08477; PF00203; PF01266	-
+Dataset_2_Global_A_fumigatus	OG0009529	Shell	10/13	2/11	South_Africa	0.01228	-	Hypothetical protein	PF00069; PF00179; PF00248	-
+Dataset_2_Global_A_fumigatus	OG0009530	Shell	10/13	1/11	South_Africa	0.00135	GNPDA1	Glucosamine-6-phosphate isomerase 1	PF00176;PF00270;PF00271;PF00439;PF04851;PF07529;PF08880;PF14619; PF01182; PF01602;PF07718;PF12717;PF14806	-
+Dataset_2_Global_A_fumigatus	OG0009531	Shell	10/13	1/11	South_Africa	0.00135	BCP1	Mss4p nuclear export	PF00293;PF05026; PF00326;PF00930; PF00515;PF07719;PF12895;PF13174;PF13176;PF13181;PF13428;PF13432;PF29407	-
+Dataset_2_Global_A_fumigatus	OG0009551	Shell	2/13	7/11	Global	0.03274	-	tRNA-Asn; tRNA-Pro; tRNA-Ser	PF00566; PF04194;PF30657; PF21204	-
+Dataset_2_Global_A_fumigatus	OG0009559	Shell	3/13	8/11	Global	0.03773	-	tRNA-Pro	PF00018;PF04366;PF07653; PF00106;PF01370;PF13561; PF00107;PF08240	-
+Dataset_2_Global_A_fumigatus	OG0009567	Shell	11/13	0/11	South_Africa	3e-05	-	Hypothetical protein	PF00023;PF12796; PF00106;PF08659;PF13561;PF23441; PF03907	-
+Dataset_2_Global_A_fumigatus	OG0009568	Shell	11/13	0/11	South_Africa	3e-05	GUA1	GMP synthase (glutamine-hydrolyzing)	PF00117;PF00958; PF00179;PF01644;PF08407;PF13632; PF01399;PF10602	-
+Dataset_2_Global_A_fumigatus	OG0009575	Shell	9/13	1/11	South_Africa	0.00453	-	Hypothetical protein	PF08700; PF11915; PF13191;PF24883	-
+Dataset_2_Global_A_fumigatus	OG0009582	Shell	9/13	1/11	South_Africa	0.00453	COX4; SER3	Cytochrome c oxidase subunit 4; Phosphoglycerate dehydrogenase ser3	PF00004;PF03028;PF07728;PF08385;PF08393;PF12774;PF12775;PF12777;PF12780;PF12781;PF17852;PF18198;PF22597;PF49575;PF51077; PF00125;PF00808; PF00389;PF02826;PF03446	-
+Dataset_2_Global_A_fumigatus	OG0009584	Shell	0/13	10/11	Global	1e-05	-	Hypothetical protein	PF00686;PF00723; PF01494; PF01535;PF13041;PF13812;PF17177;PF23276	-
+Dataset_2_Global_A_fumigatus	OG0009586	Shell	2/13	8/11	Global	0.01109	-	Hypothetical protein	PF00043;PF02798;PF13409;PF13417;PF14497; PF00076;PF15519; PF01055;PF13802;PF21365	-
+Dataset_2_Global_A_fumigatus	OG0009587	Shell	0/13	10/11	Global	1e-05	CAF17	ccr4 associated factor	PF00533;PF12738;PF16892;PF16893; PF01565; PF03188;PF16010	-
+Dataset_2_Global_A_fumigatus	OG0009588	Shell	0/13	10/11	Global	1e-05	BCK1; NDH2	External alternative NADH-ubiquinone oxidoreductase mitochondrial; mitogen-activated protein kinase kinase kinase	PF00018;PF07653;PF14604; PF00069;PF06479;PF07714; PF00069;PF07714;PF28886	-
+Dataset_2_Global_A_fumigatus	OG0009592	Shell	2/13	8/11	Global	0.01109	PAB2	poly(A) binding protein Pab2	PF00076; PF00172;PF30880; PF00566;PF23436	-
+Dataset_2_Global_A_fumigatus	OG0009593	Shell	0/13	10/11	Global	1e-05	HUS5; SER3	Phosphoglycerate dehydrogenase ser3; SUMO conjugating enzyme Hus5	PF00005;PF06472; PF00083;PF07690; PF00107;PF13602	-
+Dataset_2_Global_A_fumigatus	OG0009599	Shell	8/13	1/11	South_Africa	0.01306	NOP16	Nucleolar protein 16; tRNA-Ile	PF00023;PF12796;PF13606;PF13637;PF13857; PF00076; PF00270;PF04851	-
+Dataset_2_Global_A_fumigatus	OG0009602	Shell	9/13	1/11	South_Africa	0.00453	-	tRNA-Ala	PF00069; PF00266; PF00400	-
+Dataset_2_Global_A_fumigatus	OG0009603	Shell	8/13	2/11	South_Africa	0.04718	CCT5	T-complex protein 1 subunit epsilon	PF00118; PF00166; PF00704	-
+Dataset_2_Global_A_fumigatus	OG0009605	Shell	10/13	0/11	South_Africa	0.00015	-	Hypothetical protein	PF00018;PF00063;PF06017;PF07653;PF22773; PF00400;PF05729;PF17100;PF23381;PF24883;PF37896; PF01180	-
+Dataset_2_Global_A_fumigatus	OG0009606	Shell	10/13	0/11	South_Africa	0.00015	RPL12	60S ribosomal protein L12	PF00106;PF08659;PF13561; PF00173; PF00298;PF03946	-
+Dataset_2_Global_A_fumigatus	OG0009609	Shell	2/13	7/11	Global	0.03274	-	Hypothetical protein	PF00081;PF02777; PF00628;PF10513;PF13771;PF13831;PF13832;PF38023; PF01230;PF11969	-
+Dataset_2_Global_A_fumigatus	OG0009612	Shell	0/13	9/11	Global	4e-05	GNT1	N-acetylglucosaminyltransferase	PF00144;PF26335; PF00173;PF00175;PF00970; PF00583	-
+Dataset_2_Global_A_fumigatus	OG0009616	Shell	0/13	9/11	Global	4e-05	SDH1	succinate dehydrogenase flavoprotein subunit	PF00400; PF00890;PF02910; PF00996	-
+Dataset_2_Global_A_fumigatus	OG0009617	Shell	0/13	9/11	Global	4e-05	CPR2	Peptidyl-prolyl cis-trans isomerase B	PF00160; PF00172;PF04082; PF00501;PF13193	-
+Dataset_2_Global_A_fumigatus	OG0009621	Shell	8/13	1/11	South_Africa	0.01306	GNG1	Guanine nucleotide-binding protein subunit gamma	PF00009;PF03144;PF08938;PF22594; PF00631; PF01565;PF53302	-
+Dataset_2_Global_A_fumigatus	OG0009622	Shell	8/13	1/11	South_Africa	0.01306	FST1; MIC33; PAN2N2	Fungal specific transcription factor; PAN2-PAN3 deadenylation complex catalytic subunit pan2; Putative mitochondrial 2-oxoglutarate/malate carrier protein	PF00070;PF07992; PF00083;PF07690; PF00106;PF01370;PF13561	-
+Dataset_2_Global_A_fumigatus	OG0009634	Shell	8/13	1/11	South_Africa	0.01306	-	Hypothetical protein	PF00005;PF00664; PF00175;PF00258;PF00667; PF00512	-
+Dataset_2_Global_A_fumigatus	OG0009635	Shell	8/13	1/11	South_Africa	0.01306	-	Hypothetical protein	PF00173;PF01070; PF00459; PF02771;PF08028	-
+Dataset_2_Global_A_fumigatus	OG0009636	Shell	8/13	1/11	South_Africa	0.01306	ILV6	acetolactate synthase, regulatory subunit	PF00083;PF07690; PF01842;PF10369;PF22629; PF04082	-
+Dataset_2_Global_A_fumigatus	OG0009637	Shell	8/13	1/11	South_Africa	0.01306	CHI2	Chitinase 2	PF00501; PF00704; PF01546;PF07687	-
+Dataset_2_Global_A_fumigatus	OG0009647	Shell	9/13	0/11	South_Africa	0.00059	-	tRNA-Asn	PF00013; PF02133; PF10361;PF37899	-
+Dataset_2_Global_A_fumigatus	OG0009650	Shell	7/13	1/11	South_Africa	0.03347	HELB3	Cytochrome P450 monooxygenase helB3	PF00013; PF00067; PF01106;PF08712	-
+Dataset_2_Global_A_fumigatus	OG0009651	Shell	1/13	7/11	Global	0.00781	-	Hypothetical protein	PF00172;PF04082; PF00996; PF02141;PF03456	-
+Dataset_2_Global_A_fumigatus	OG0009662	Shell	7/13	1/11	South_Africa	0.03347	TRM10	tRNA (guanine(9)-N(1))-methyltransferase	PF00004;PF22942;PF38266; PF00076; PF00251;PF08244	-
+Dataset_2_Global_A_fumigatus	OG0009668	Shell	0/13	8/11	Global	0.00022	PRP45	mRNA splicing protein	PF00343; PF01593;PF13450; PF02731	-
+Dataset_2_Global_A_fumigatus	OG0009675	Shell	7/13	1/11	South_Africa	0.03347	-	Hypothetical protein	PF00270;PF04851; PF01565;PF53302; PF03928	-
+Dataset_2_Global_A_fumigatus	OG0009676	Shell	7/13	1/11	South_Africa	0.03347	ABD1	mRNA cap guanine-N7 methyltransferase	PF00012;PF06723; PF00169;PF16016;PF16746; PF00583;PF08445;PF13508;PF13673	-
+Dataset_2_Global_A_fumigatus	OG0009679	Shell	0/13	8/11	Global	0.00022	LYS1	Saccharopine dehydrogenase; tRNA-Ile	PF00400;PF08662;PF53472; PF00682;PF22617; PF01048	-
+Dataset_2_Global_A_fumigatus	OG0009684	Shell	7/13	1/11	South_Africa	0.03347	NBP35	cytosolic Fe-S cluster assembly factor nbp35; tRNA-Asp	PF00200;PF13574;PF13582;PF13583;PF13688;PF17771; PF01656;PF10609;PF53348; PF01979	-
+Dataset_2_Global_A_fumigatus	OG0009686	Shell	8/13	0/11	South_Africa	0.00197	ADH1_2	Alcohol dehydrogenase	PF00067; PF00085;PF06201; PF00107;PF08240	-
+Dataset_2_Global_A_fumigatus	OG0009697	Shell	0/13	5/11	Global	0.01087	SET1	histone methyltransferase set1; tRNA-Met	PF00177; PF00856;PF11764;PF11767; PF01794;PF08030	-
+Dataset_2_Global_A_fumigatus	OG0009701	Shell	1/13	6/11	Global	0.02326	NRPS8_1	Nonribosomal peptide synthetase 8; tRNA-Val	PF00501;PF00550;PF00668; PF00627;PF00789;PF22562;PF24560; PF03190	-
+Dataset_2_Global_A_fumigatus	OG0009705	Shell	1/13	6/11	Global	0.02326	-	Hypothetical protein	PF00190; PF03097;PF13949; PF30910	-
+Dataset_2_Global_A_fumigatus	OG0009706	Shell	1/13	6/11	Global	0.02326	-	Hypothetical protein	PF00153; PF00227; PF01425	-
+Dataset_2_Global_A_fumigatus	OG0009723	Shell	0/13	7/11	Global	0.00095	FPR4	peptidylprolyl isomerase fpr4	PF00254;PF17800; PF00795; PF00891	-
+Dataset_2_Global_A_fumigatus	OG0009739	Shell	0/13	6/11	Global	0.00343	-	Hypothetical protein	PF01398;PF08969;PF14464; PF01602;PF07718;PF12717;PF14806; PF02383;PF12456	-
+Dataset_2_Global_A_fumigatus	OG0009757	Shell	0/13	5/11	Global	0.01087	ATP1; DOP1	Alpha subunit of the F1 sector of mitochondrial F1F0 ATP synthase; Endosome to Golgi transport protein	PF00006;PF00306;PF02874; PF00098; PF00180	-
+Dataset_2_Global_A_fumigatus	OG0009760	Shell	0/13	6/11	Global	0.00343	DRS1; GLD1	mitochondrial glycerol dehydrogenase Gld1; nucleolar DEAD-box protein required for synthesis of 60S ribosomal subunit	PF00069;PF00400;PF07714;PF22956; PF00083;PF07690;PF12832; PF00248	-
+Dataset_2_Global_A_fumigatus	OG0009769	Shell	0/13	5/11	Global	0.01087	TIM10; VMA2	Vacuolar ATP synthase subunit B; protein transporter tim10	PF00006;PF22919; PF02953; PF03248	-
+Dataset_2_Global_A_fumigatus	OG0009772	Shell	0/13	6/11	Global	0.00343	ATP9	ATPase complex subunit 9	PF00076; PF00137; PF01571;PF08669	-
+Dataset_2_Global_A_fumigatus	OG0009785	Shell	0/13	4/11	Global	0.03106	LSM6	U4/U6-U5 snRNP complex subunit lsm6	PF00144; PF01423; PF04082	-
+Dataset_2_Global_A_fumigatus	OG0009797	Shell	6/13	0/11	South_Africa	0.01618	ERG13B	Hydroxymethylglutaryl-CoA synthase erg13B	PF01154;PF08540; PF04063;PF04064; PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009814	Shell	0/13	5/11	Global	0.01087	ARG2; SLX4	5'-flap endonuclease; Amino-acid acetyltransferase, mitochondrial	PF00441;PF02770;PF02771;PF08028; PF04768;PF43722; PF09494	-
+Dataset_2_Global_A_fumigatus	OG0009817	Shell	0/13	5/11	Global	0.01087	SOH1	suppressor of hpr1	PF01055;PF13802;PF21365; PF03537; PF04616	-
+Dataset_2_Global_A_fumigatus	OG0009831	Shell	0/13	4/11	Global	0.03106	ATM1	Iron-sulfur clusters transporter atm1, mitochondrial	PF00005;PF00664; PF01565;PF53302; PF11976	-
+Dataset_2_Global_A_fumigatus	OG0009837	Shell	0/13	5/11	Global	0.01087	NDE1	NADH:ubiquinone oxidoreductase	PF00106;PF08659;PF13561; PF00107;PF08240; PF00191	-
+Dataset_2_Global_A_fumigatus	OG0009840	Shell	0/13	5/11	Global	0.01087	RVB1	RuvB ATP-dependent DNA helicase pontin	PF00106;PF08659;PF13561; PF00320;PF00989;PF08447;PF53470; PF02127	-
+Dataset_2_Global_A_fumigatus	OG0009846	Shell	5/13	0/11	South_Africa	0.04115	-	Hypothetical protein	PF00487; PF01565; PF06441	-
+Dataset_2_Global_A_fumigatus	OG0009847	Shell	5/13	0/11	South_Africa	0.04115	MCM3	MCM DNA helicase complex subunit	PF00493;PF14551;PF17207;PF17855;PF23191; PF06824; PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009848	Shell	5/13	0/11	South_Africa	0.04115	GB1	Guanine nucleotide-binding protein subunit beta	PF00400;PF25391; PF00775	-
+Dataset_2_Global_A_fumigatus	OG0009849	Shell	5/13	0/11	South_Africa	0.04115	-	tRNA-Ile	PF03648;PF07477;PF07488; PF38038	-
+Dataset_2_Global_A_fumigatus	OG0009853	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00172; PF01261;PF07690; PF01262;PF05222	-
+Dataset_2_Global_A_fumigatus	OG0009854	Shell	0/13	4/11	Global	0.03106	UBP16	ubiquitin-specific protease	PF00070;PF00581;PF02852;PF07992; PF00443; PF33991	-
+Dataset_2_Global_A_fumigatus	OG0009855	Shell	0/13	4/11	Global	0.03106	MET3	Sulfate adenylyltransferase	PF01583;PF01747;PF14306; PF38335	-
+Dataset_2_Global_A_fumigatus	OG0009860	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00205;PF02775;PF02776; PF03595; PF13380	-
+Dataset_2_Global_A_fumigatus	OG0009869	Shell	0/13	4/11	Global	0.03106	RPL38	60S ribosomal protein L38	PF00070;PF07992; PF00724; PF01781	-
+Dataset_2_Global_A_fumigatus	OG0009876	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF06825	-
+Dataset_2_Global_A_fumigatus	OG0009885	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00650;PF03765; PF07716; PF10190	-
+Dataset_2_Global_A_fumigatus	OG0009886	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF01699; PF13191;PF24883; PF14222;PF14225	-
+Dataset_2_Global_A_fumigatus	OG0009887	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF01106;PF08712	-
+Dataset_2_Global_A_fumigatus	OG0009889	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF02194;PF08628; PF12157;PF33155; PF12814	-
+Dataset_2_Global_A_fumigatus	OG0009892	Shell	0/13	4/11	Global	0.03106	MCD4	Glycosyl phosphatidyl inositol anchor synthesis	PF01663;PF04987; PF01822;PF09362; PF09424	-
+Dataset_2_Global_A_fumigatus	OG0009901	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF01412; PF03443; PF17078	-
+Dataset_2_Global_A_fumigatus	OG0009902	Shell	0/13	4/11	Global	0.03106	COX17_1	Cytochrome c oxidase copper chaperone	PF00152;PF01336;PF20917; PF00995; PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009903	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF01189;PF21148;PF21153; PF13824;PF20179; PF17784	-
+Dataset_2_Global_A_fumigatus	OG0009905	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00249;PF15963; PF01894; PF03169	-
+Dataset_2_Global_A_fumigatus	OG0009907	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13857; PF00069;PF07714; PF02518;PF08676;PF13589	-
+Dataset_2_Global_A_fumigatus	OG0009908	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF38821	-
+Dataset_2_Global_A_fumigatus	OG0009909	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF01636; PF31392; PF33912	-
+Dataset_2_Global_A_fumigatus	OG0009910	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF07716;PF30949	-
+Dataset_2_Global_A_fumigatus	OG0009911	Shell	0/13	4/11	Global	0.03106	SEC24	COPII subunit	PF00227; PF00626;PF04810;PF04811;PF04815;PF08033; PF26146	-
+Dataset_2_Global_A_fumigatus	OG0009912	Shell	0/13	4/11	Global	0.03106	AIM24_1; GFA1	Altered inheritance of mitochondria protein 24, mitochondrial; glutamine--fructose-6-phosphate transaminase (isomerizing)	PF00270;PF04851; PF01380;PF13537	-
+Dataset_2_Global_A_fumigatus	OG0009913	Shell	0/13	4/11	Global	0.03106	AIM24_2; SET1	Altered inheritance of mitochondria protein 24, mitochondrial; histone methyltransferase set1	PF00628;PF01426;PF13771;PF13831;PF13832; PF00856;PF11764;PF11767; PF01987	-
+Dataset_2_Global_A_fumigatus	OG0009914	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00153; PF00205;PF02775;PF02776; PF01546;PF07687	-
+Dataset_2_Global_A_fumigatus	OG0009915	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF12171; PF12520; PF13450	-
+Dataset_2_Global_A_fumigatus	OG0009916	Shell	0/13	4/11	Global	0.03106	-	tRNA-Met	PF01546;PF07687	-
+Dataset_2_Global_A_fumigatus	OG0009918	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF03171;PF14226; PF05978;PF07690; PF07690	-
+Dataset_2_Global_A_fumigatus	OG0009919	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00067; PF00676; PF03951	-
+Dataset_2_Global_A_fumigatus	OG0009920	Shell	0/13	4/11	Global	0.03106	-	Hypothetical protein	PF00106;PF13561; PF00226; PF00648;PF01067;PF25435	-
+Dataset_4_Combined_Section_Nigri	OG0000053	Shell	8/8	7/14	South_Africa	0.02247	ARP3; DBP7; VMA11	ATP-dependent RNA helicase dbp7; Actin-related protein 3; H(+)-transporting V1 sector ATPase subunit A	PF00005;PF00664; PF00022; PF00023;PF03009;PF12796;PF13606;PF13637;PF25329	-
+Dataset_4_Combined_Section_Nigri	OG0000055	Shell	8/8	7/14	South_Africa	0.02247	NPR3; PRP43; RIB5	DEAH-box ATP-dependent RNA helicase prp43; Nitrogen permease regulator 3; Riboflavin synthase alpha chain	PF00083;PF07690; PF00106;PF01370;PF08659;PF13561; PF00172;PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0000064	Shell	8/8	7/14	South_Africa	0.02247	GAL4_2; VMA1_3	H(+)-transporting V1 sector ATPase subunit A; transcription factor	PF00172; PF00173; PF00501;PF00550;PF01370;PF07993;PF23562	-
+Dataset_4_Combined_Section_Nigri	OG0000127	Shell	4/8	14/14	Global	0.00957	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637;PF13857; PF00069; PF00075	-
+Dataset_4_Combined_Section_Nigri	OG0000333	Shell	4/8	14/14	Global	0.00957	BNA52; EG7A; GGS1	40s ribosomal protein L44e; Endoglucanase 7a; Kynureninase 2	PF00106;PF13561; PF00249; PF00348	-
+Dataset_4_Combined_Section_Nigri	OG0000343	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Pro; tRNA-Val	PF00135;PF20434; PF00478;PF00571; PF00505	-
+Dataset_4_Combined_Section_Nigri	OG0000620	Shell	8/8	7/14	South_Africa	0.02247	CCT6; CWC24; ERG9	HIR complex subunit; RNA-splicing factor; T-complex protein 1 subunit zeta	PF00009;PF00679;PF03144;PF06421; PF00083;PF07690; PF00097;PF00642;PF13445;PF13923	-
+Dataset_4_Combined_Section_Nigri	OG0002116	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Asp; tRNA-Glu	PF00067; PF00106;PF08659;PF13561;PF23441; PF00106;PF13561	-
+Dataset_4_Combined_Section_Nigri	OG0002170	Shell	8/8	7/14	South_Africa	0.02247	GAL4_2	transcription factor	PF00026; PF00043;PF02798;PF14497; PF00106;PF08659;PF13561	-
+Dataset_4_Combined_Section_Nigri	OG0004016	Shell	5/8	14/14	Global	0.03636	GSP1	GTP-binding nuclear protein gsp1/Ran	PF00009;PF03144;PF08938;PF22594; PF00025;PF00071;PF08477; PF00069	-
+Dataset_4_Combined_Section_Nigri	OG0005178	Shell	5/8	14/14	Global	0.03636	DBP9; LOC1; SIN4	60S ribosomal subunit assembly/export protein; ATP-dependent DNA/RNA helicase; DNA topoisomerase 2	PF00012;PF06723; PF00046;PF24818; PF00106;PF08659;PF13561	-
+Dataset_4_Combined_Section_Nigri	OG0008931	Shell	8/8	6/14	South_Africa	0.01771	DUR31	putative urea active transporter 1; tRNA-Glu	PF00069;PF07714; PF00106;PF08659;PF13561; PF00149	-
+Dataset_4_Combined_Section_Nigri	OG0009948	Shell	8/8	4/14	South_Africa	0.00169	-	tRNA-Ile	PF00106; PF00169;PF00225;PF12423;PF12473;PF16183;PF16796; PF00324;PF13520	-
+Dataset_4_Combined_Section_Nigri	OG0010256	Shell	8/8	7/14	South_Africa	0.02247	DLH1_2	carboxymethylenebutenolidase; tRNA-Phe	PF00168;PF25331;PF25669; PF00172; PF01544	-
+Dataset_4_Combined_Section_Nigri	OG0010297	Shell	5/8	14/14	Global	0.03636	LIG4; RAT1; TRM61	5'-3' exoribonuclease 2; DNA ligase (ATP); Vacuolar ATP synthase subunit B	PF00006;PF22919; PF00056;PF02866; PF00349;PF03727	-
+Dataset_4_Combined_Section_Nigri	OG0010303	Shell	5/8	14/14	Global	0.03636	ABC1; ERG1	Squalene epoxidase; mitochondrial chaperone	PF00005;PF00664; PF00083;PF07690; PF00106;PF08659;PF13561	Multidrug_Efflux_ABC_MFS
+Dataset_4_Combined_Section_Nigri	OG0010309	Shell	5/8	14/14	Global	0.03636	NRPS4	Nonribosomal peptide synthetase 4; tRNA-Gln; tRNA-Thr	PF00106;PF00501;PF00550;PF01370;PF07993;PF08659;PF13561; PF00248; PF00459	-
+Dataset_4_Combined_Section_Nigri	OG0010334	Shell	5/8	14/14	Global	0.03636	GET3	Golgi to ER traffic-related protein	PF00036;PF00153;PF13202;PF13405;PF13499;PF13833; PF00067; PF00069;PF07714	-
+Dataset_4_Combined_Section_Nigri	OG0010335	Shell	5/8	14/14	Global	0.03636	-	Hypothetical protein	PF00004;PF02359;PF02933;PF17862; PF00018;PF00241;PF07653;PF14604; PF00076	-
+Dataset_4_Combined_Section_Nigri	OG0010339	Shell	5/8	14/14	Global	0.03636	LIG4; MET3; MRPL19	DNA ligase (ATP); Sulfate adenylyltransferase; V-ATPase V1 sector subunit E	PF00005;PF00664; PF00018;PF00617;PF00618;PF07653;PF14604;PF23518;PF25006;PF25008; PF00150	-
+Dataset_4_Combined_Section_Nigri	OG0010352	Shell	8/8	7/14	South_Africa	0.02247	DMXL1; MDV1	DmX-like protein 1; Mitochondrial fission protein	PF00044;PF02800; PF00107;PF08240; PF00128	-
+Dataset_4_Combined_Section_Nigri	OG0010431	Shell	5/8	14/14	Global	0.03636	FIS1	Mitochondrial fission 1 protein; tRNA-Ala	PF00005;PF12848; PF00484; PF00561;PF12146;PF12697;PF34811	-
+Dataset_4_Combined_Section_Nigri	OG0010457	Shell	8/8	6/14	South_Africa	0.01771	FGAOX3_2; TOA2	Chanoclavine-I aldehyde reductase fgaOx3; Transcription initiation factor IIA small chain (TFIIA 13.5 kDa subunit); tRNA-Gly	PF00023;PF12796;PF13606;PF13637; PF00152;PF01336; PF00172;PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0010555	Shell	4/8	13/14	Global	0.03934	-	Hypothetical protein	PF00083;PF07690; PF00107;PF08240; PF00107;PF08240;PF13602	-
+Dataset_4_Combined_Section_Nigri	OG0010635	Shell	8/8	7/14	South_Africa	0.02247	OXR1; TIM21	mitochondrial import inner membrane translocase subunit tim21; oxidation resistance protein 1; tRNA-Tyr	PF00083;PF07690; PF00610;PF00615;PF25889; PF00702	-
+Dataset_4_Combined_Section_Nigri	OG0010649	Shell	3/8	14/14	Global	0.00213	GRX5; RPL37	60S ribosomal protein L37; monothiol glutaredoxin grx5	PF00005;PF00664; PF00107;PF08240;PF13602; PF00153	-
+Dataset_4_Combined_Section_Nigri	OG0010657	Shell	4/8	13/14	Global	0.03934	BNA4; DBP5; NRC2	RNA helicase required for poly(A+) mRNA export; SNF1-interacting protein; kynurenine 3-monooxygenase, mitochondrial precursor	PF00069;PF07714; PF00270;PF00271; PF00450	-
+Dataset_4_Combined_Section_Nigri	OG0010673	Shell	3/8	14/14	Global	0.00213	BRE1	E3 ubiquitin-protein ligase bre1; tRNA-Thr	PF00083;PF07690; PF00248; PF00654	-
+Dataset_4_Combined_Section_Nigri	OG0010729	Shell	8/8	7/14	South_Africa	0.02247	DBP10	ATP-dependent RNA helicase dbp10	PF00069;PF07714; PF00106;PF13561; PF00171	-
+Dataset_4_Combined_Section_Nigri	OG0010739	Shell	4/8	13/14	Global	0.03934	BRE1; ERG5; ERG9	E3 ubiquitin-protein ligase bre1; RNA polymerase C-22 sterol desaturase; RNA polymerase II mediator complex subunit	PF00043;PF02798;PF13409;PF13410;PF13417;PF14497; PF00067; PF00083;PF07690	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_4_Combined_Section_Nigri	OG0010743	Shell	4/8	13/14	Global	0.03934	ATP7	ATP synthase d subunit	PF00083;PF07690; PF00155; PF00172;PF28706	-
+Dataset_4_Combined_Section_Nigri	OG0010756	Shell	2/8	12/14	Global	0.00832	DPH5; ERF2; TOA2	Eukaryotic peptide chain release factor GTP-binding subunit; Transcription initiation factor IIA small chain (TFIIA 13.5 kDa subunit); diphthine synthase	PF00069;PF07714; PF00155; PF00590	-
+Dataset_4_Combined_Section_Nigri	OG0010792	Shell	2/8	14/14	Global	0.00038	CCT6; FSL1; RPL3	60S ribosomal protein L3; Fusarielin synthase fsl1; T-complex protein 1 subunit zeta	PF00109;PF02801; PF00118; PF00171	-
+Dataset_4_Combined_Section_Nigri	OG0010831	Shell	8/8	7/14	South_Africa	0.02247	NSA2	Ribosome bioproteinsis protein	PF00005; PF00248; PF00610;PF00621;PF00780;PF15405	-
+Dataset_4_Combined_Section_Nigri	OG0010837	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00172; PF00326;PF01738;PF07859;PF08840;PF20434; PF01554	-
+Dataset_4_Combined_Section_Nigri	OG0010848	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Lys	PF01480; PF01979; PF02569	-
+Dataset_4_Combined_Section_Nigri	OG0010850	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00043;PF13409;PF13410; PF00083;PF07690; PF01185	-
+Dataset_4_Combined_Section_Nigri	OG0010851	Shell	8/8	6/14	South_Africa	0.01771	GAL4_5	transcription factor	PF00172; PF00432; PF29418	-
+Dataset_4_Combined_Section_Nigri	OG0010853	Shell	3/8	13/14	Global	0.01088	CSR1; END3; TRP3_5	Vacuolar ATP synthase subunit B; anthranilate synthase / indole-3-glycerol phosphate synthase; endocytosis defective-related protein	PF00006;PF22919; PF00036;PF00569;PF13202;PF13405;PF13499;PF29051; PF00036;PF12761;PF12763	-
+Dataset_4_Combined_Section_Nigri	OG0010854	Shell	3/8	13/14	Global	0.01088	ERG3A; RAI1	Delta(7)-sterol 5(6)-desaturas erg3A; decapping endonuclease targeting mRNA; tRNA-Gly	PF00025;PF00071;PF01926;PF04670;PF08477; PF00295; PF01301;PF18120	-
+Dataset_4_Combined_Section_Nigri	OG0010859	Shell	8/8	7/14	South_Africa	0.02247	IML2; ISN1	IMP 5'-nucleotidase; Mitochondrial outer membrane protein iml2	PF00023;PF12796;PF13606;PF13637;PF13857; PF00069;PF07714;PF16797; PF00106;PF08659;PF13561	-
+Dataset_4_Combined_Section_Nigri	OG0010877	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00106;PF08659;PF13561; PF00412; PF00676	-
+Dataset_4_Combined_Section_Nigri	OG0010883	Shell	8/8	7/14	South_Africa	0.02247	HSP70; MRPS12; VMA6	37S ribosomal protein S12, mitochondrial; 70-kilodalton heat shock protein; H(+)-transporting V0 sector ATPase subunit d	PF00011;PF17886; PF00012;PF06723; PF00164	Thermotolerance_HSP90_CellWall
+Dataset_4_Combined_Section_Nigri	OG0010884	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00083;PF07690; PF00107;PF08240; PF00350;PF01031	-
+Dataset_4_Combined_Section_Nigri	OG0010886	Shell	8/8	7/14	South_Africa	0.02247	ATM1; DBP4	ATP-dependent RNA helicase dbp4; Iron-sulfur clusters transporter atm1, mitochondrial	PF00004; PF00005;PF00664; PF00249;PF13921	-
+Dataset_4_Combined_Section_Nigri	OG0010887	Shell	8/8	7/14	South_Africa	0.02247	AIM24_1	Altered inheritance of mitochondria protein 24, mitochondrial	PF00172;PF04082; PF00400;PF00646;PF12937; PF00583;PF00933;PF32483	-
+Dataset_4_Combined_Section_Nigri	OG0010888	Shell	8/8	7/14	South_Africa	0.02247	URE1	Urease	PF00144; PF00289;PF00364;PF02626;PF02682;PF02785;PF02786;PF07478; PF00449;PF00547;PF00699;PF01979	-
+Dataset_4_Combined_Section_Nigri	OG0010894	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Glu; tRNA-Thr	PF00025;PF00071;PF01926;PF08477; PF00097;PF13920; PF00132;PF00483;PF12804;PF25087	-
+Dataset_4_Combined_Section_Nigri	OG0010897	Shell	8/8	7/14	South_Africa	0.02247	ARP3; DRS2; ELP3	Actin-related protein 3; Elongator subunit; aminophospholipid translocase	PF00022; PF00083;PF07690; PF00122;PF00689;PF00690;PF00702;PF13246	-
+Dataset_4_Combined_Section_Nigri	OG0010898	Shell	8/8	7/14	South_Africa	0.02247	HIS7; LYS12; RPL38	60S ribosomal protein L38; Histidine biosynthesis bifunctional protein hisB; homoisocitrate dehydrogenase	PF00069;PF07714; PF00180; PF00316;PF18913	-
+Dataset_4_Combined_Section_Nigri	OG0010899	Shell	8/8	7/14	South_Africa	0.02247	CWC15; VPH1	H(+)-transporting V0 sector ATPase subunit a; complexed with cef1p	PF00067;PF54216; PF00076;PF10378;PF10567; PF00324;PF13520	-
+Dataset_4_Combined_Section_Nigri	OG0010900	Shell	8/8	7/14	South_Africa	0.02247	GRC3	Polynucleotide 5'-hydroxyl-kinase grc3	PF00106;PF08659;PF13561; PF00187;PF00704;PF26794;PF30526;PF30529; PF00481	-
+Dataset_4_Combined_Section_Nigri	OG0010901	Shell	8/8	7/14	South_Africa	0.02247	CHIA1	Acidic mammalian chitinase	PF00067; PF00106;PF13561; PF00172	-
+Dataset_4_Combined_Section_Nigri	OG0010903	Shell	8/8	7/14	South_Africa	0.02247	ICL1; NOP12	Nucleolar protein 12; isocitrate lyase 1	PF00005; PF00043;PF00647;PF02798;PF13410; PF00076	-
+Dataset_4_Combined_Section_Nigri	OG0010907	Shell	8/8	7/14	South_Africa	0.02247	PAM16; PAM18; PFA4	Palmitoyltransferase; mitochondrial import inner membrane translocase subunit TIM14; mitochondrial import inner membrane translocase subunit TIM16	PF00300; PF01048; PF01088	-
+Dataset_4_Combined_Section_Nigri	OG0010910	Shell	8/8	7/14	South_Africa	0.02247	ABC1; DRE2; MCM5	electron carrier; minichromosome maintenance protein 5; mitochondrial chaperone	PF00005;PF00664; PF00295; PF00493;PF07728;PF14551;PF17207;PF17855;PF21933	Multidrug_Efflux_ABC_MFS
+Dataset_4_Combined_Section_Nigri	OG0010911	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Ala; tRNA-Phe	PF00022; PF00076;PF01585; PF00122;PF00689;PF00690;PF00702;PF13246	-
+Dataset_4_Combined_Section_Nigri	OG0010914	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637;PF13857;PF24513;PF24521; PF00083;PF07690; PF00107;PF08240;PF13602	-
+Dataset_4_Combined_Section_Nigri	OG0010920	Shell	8/8	6/14	South_Africa	0.01771	GB1; PRE7; RPC2	DNA-directed RNA polymerase III subunit; Guanine nucleotide-binding protein subunit beta; Proteasome subunit beta type-6	PF00067; PF00107;PF08240;PF13602; PF00179	-
+Dataset_4_Combined_Section_Nigri	OG0010921	Shell	2/8	13/14	Global	0.00235	HIS1; PYR1	ATP phosphoribosyltransferase (ATP-PRTase) (ATP-PRT); Orotidine 5'-phosphate decarboxylase; tRNA-Ala	PF00083;PF07690; PF00174; PF00498	-
+Dataset_4_Combined_Section_Nigri	OG0010922	Shell	8/8	7/14	South_Africa	0.02247	GNG1; RPL35B	60S ribosomal protein L35B; Guanine nucleotide-binding protein subunit gamma; tRNA-Gly	PF00128; PF00144;PF11954; PF00149	-
+Dataset_4_Combined_Section_Nigri	OG0010923	Shell	8/8	7/14	South_Africa	0.02247	AIM24_1; DHG2; RMT2	Altered inheritance of mitochondria protein 24, mitochondrial; Arginine N-methyltransferase 2; L-rhamnose-1-dehydrogenase	PF00106;PF08659;PF13561; PF00107;PF08240;PF16912; PF00199;PF06628	-
+Dataset_4_Combined_Section_Nigri	OG0010924	Shell	8/8	7/14	South_Africa	0.02247	UTP10	snoRNA-binding rRNA-processing protein utp10; tRNA-Glu	PF00134;PF08613; PF00285; PF00579	-
+Dataset_4_Combined_Section_Nigri	OG0010928	Shell	8/8	7/14	South_Africa	0.02247	ERG13A	Hydroxymethylglutaryl-CoA synthase erg13A	PF00004;PF08542;PF21960; PF00171;PF05893; PF00172;PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0010929	Shell	8/8	7/14	South_Africa	0.02247	DBP9; MAK5; TRM5	ATP-dependent DNA/RNA helicase; ATP-dependent RNA helicase; tRNA(m(1)G37)methyltransferase	PF00069;PF07714;PF25421; PF00144; PF00172;PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0010930	Shell	8/8	6/14	South_Africa	0.01771	BENA56; ERG25B; ERV25	Methylsterol monooxygenase erg25B; Tubulin beta chain; mitochondrial import inner membrane translocase subunit TIM14	PF00091;PF03953;PF31485; PF00122;PF00689;PF00690;PF00702;PF13246; PF00179	-
+Dataset_4_Combined_Section_Nigri	OG0010931	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00004;PF22942; PF00043;PF02798;PF13409;PF13410;PF13417;PF14497; PF00067	-
+Dataset_4_Combined_Section_Nigri	OG0010933	Shell	8/8	7/14	South_Africa	0.02247	CLU1	Intracellular distribution of mitochondria	PF00005;PF01061;PF06422; PF00732;PF05199; PF00829	-
+Dataset_4_Combined_Section_Nigri	OG0010936	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00004;PF09079;PF13191;PF13401;PF22606; PF00067; PF00132;PF00483;PF12804;PF25087	-
+Dataset_4_Combined_Section_Nigri	OG0010937	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Glu	PF00081;PF02777; PF00171; PF00999;PF08619	-
+Dataset_4_Combined_Section_Nigri	OG0010939	Shell	8/8	7/14	South_Africa	0.02247	ADK1; CLA4; RPL27A	60S ribosomal protein L27A; Adenylate kinase; Protein kinase	PF00004;PF13086;PF13087;PF13245;PF17866; PF00023;PF12796;PF13606;PF13637; PF00067	-
+Dataset_4_Combined_Section_Nigri	OG0010940	Shell	8/8	7/14	South_Africa	0.02247	DBP10; GTR1	ATP-dependent RNA helicase dbp10; GTP-binding protein gtr1	PF00005;PF00664; PF00023;PF03009;PF12796;PF13606;PF13637;PF25329; PF00043;PF02798;PF13409;PF13410;PF13417;PF14497	-
+Dataset_4_Combined_Section_Nigri	OG0010941	Shell	8/8	7/14	South_Africa	0.02247	GAL4_2	tRNA-Ser; transcription factor	PF00043;PF02798;PF13409;PF13410;PF13417;PF14497; PF00106;PF13561; PF00135	-
+Dataset_4_Combined_Section_Nigri	OG0010942	Shell	8/8	7/14	South_Africa	0.02247	FGAOX3_2; PRP43; RCF1	Chanoclavine-I aldehyde reductase fgaOx3; DEAH-box ATP-dependent RNA helicase prp43; Respiratory supercomplex factor 1, mitochondrial	PF00172; PF00270;PF00271;PF04408;PF07717;PF13401;PF21010; PF00724	-
+Dataset_4_Combined_Section_Nigri	OG0010943	Shell	2/8	13/14	Global	0.00235	ADH1_2; CCT5; GNPDA1	Alcohol dehydrogenase; Glucosamine-6-phosphate isomerase 1; T-complex protein 1 subunit epsilon	PF00107;PF08240; PF00118; PF00132;PF00483;PF12804;PF25087	Tissue_Invasive_Proteases_Alp1_Mep
+Dataset_4_Combined_Section_Nigri	OG0010947	Shell	8/8	7/14	South_Africa	0.02247	EFG1	18S rRNA maturation protein	PF00069; PF00153; PF00478;PF03060	-
+Dataset_4_Combined_Section_Nigri	OG0010948	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00083;PF07690; PF00097;PF13445;PF13923; PF00646;PF12937;PF13516	-
+Dataset_4_Combined_Section_Nigri	OG0010949	Shell	8/8	7/14	South_Africa	0.02247	-	tRNA-Ala	PF00106;PF08659;PF13561;PF23441; PF00324;PF13520; PF00328	-
+Dataset_4_Combined_Section_Nigri	OG0010950	Shell	8/8	7/14	South_Africa	0.02247	NOP56; VMA1_2	H(+)-transporting V1 sector ATPase subunit A; snoRNP complex protein nop56; tRNA-Phe	PF00006;PF22919; PF00173; PF00173;PF00487	-
+Dataset_4_Combined_Section_Nigri	OG0010952	Shell	8/8	7/14	South_Africa	0.02247	TIM9	protein transporter tim9	PF00023;PF03009;PF12796;PF13637;PF25329; PF00505; PF00682;PF22615	-
+Dataset_4_Combined_Section_Nigri	OG0010966	Shell	2/8	13/14	Global	0.00235	-	Hypothetical protein	PF00240;PF00443; PF00583;PF13508;PF13673; PF00702;PF13242;PF13419	-
+Dataset_4_Combined_Section_Nigri	OG0010971	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00004;PF08740;PF25426; PF00485;PF14681; PF02238	-
+Dataset_4_Combined_Section_Nigri	OG0010974	Shell	8/8	7/14	South_Africa	0.02247	EGC1; HIR3; MVP1	Histone transcription regulator 3; Sorting nexin mvp1; endo-1,4-beta-glucanase	PF00026; PF00106;PF08659;PF13561; PF00248	-
+Dataset_4_Combined_Section_Nigri	OG0010976	Shell	8/8	7/14	South_Africa	0.02247	FSL1; MOB11	Fusarielin synthase fsl1; Maintenance of ploidy protein mob1	PF00043;PF02798;PF13409;PF13410;PF13417;PF14497; PF00083;PF07690; PF00109;PF02801	-
+Dataset_4_Combined_Section_Nigri	OG0010977	Shell	8/8	7/14	South_Africa	0.02247	PRP43; SYB1	DEAH-box ATP-dependent RNA helicase prp43; SNAP receptor, synaptobrevin	PF00023;PF12796;PF13606;PF13637;PF13857; PF00070;PF07992;PF22366; PF00106;PF08659;PF13561	-
+Dataset_4_Combined_Section_Nigri	OG0010978	Shell	8/8	7/14	South_Africa	0.02247	-	Hypothetical protein	PF00107;PF08240; PF00172; PF01301;PF10435;PF13363;PF13364	-
+Dataset_4_Combined_Section_Nigri	OG0010979	Shell	8/8	7/14	South_Africa	0.02247	ATP1_2; PAB1_2	Alpha subunit of the F1 sector of mitochondrial F1F0 ATP synthase; Protein phosphatase PP2A regulatory subunit B	PF00005;PF00664; PF00006;PF00306;PF02874; PF00076;PF00658;PF13893	-
+Dataset_4_Combined_Section_Nigri	OG0010980	Shell	7/8	4/14	South_Africa	0.02374	NOP9	Nucleolar protein 9	PF01480; PF01734; PF05724;PF08241;PF08242	-
+Dataset_4_Combined_Section_Nigri	OG0010981	Shell	8/8	5/14	South_Africa	0.00552	-	Hypothetical protein	PF00009;PF01926;PF04760;PF11987;PF22042; PF00248; PF00534;PF13692	-
+Dataset_4_Combined_Section_Nigri	OG0010982	Shell	8/8	6/14	South_Africa	0.01771	RIB1; VPS26	GTP cyclohydrolase II; Vacuolar protein sorting-associated protein 26; tRNA-Thr	PF00172; PF00172;PF04082;PF54298; PF00755	-
+Dataset_4_Combined_Section_Nigri	OG0010992	Shell	8/8	6/14	South_Africa	0.01771	OLE1; ROT1; RPS25	40S ribosomal protein S25; RNA polymerase II subunit A C-terminal domain phosphatase; Reversal of tor2 lethality	PF00173;PF00487; PF00221; PF00281;PF00673	-
+Dataset_4_Combined_Section_Nigri	OG0010995	Shell	8/8	6/14	South_Africa	0.01771	GNG1; MSH2	Guanine nucleotide-binding protein subunit gamma; MutS-like protein	PF00172;PF04082;PF53409;PF54298; PF00488;PF01624;PF05188;PF05190;PF05192;PF32418; PF00631	-
+Dataset_4_Combined_Section_Nigri	OG0011001	Shell	8/8	6/14	South_Africa	0.01771	RIB5	Riboflavin synthase alpha chain	PF00378;PF16113; PF00408;PF21404;PF21405; PF01284	-
+Dataset_4_Combined_Section_Nigri	OG0011005	Shell	8/8	6/14	South_Africa	0.01771	-	tRNA-Lys	PF00072;PF37770; PF00097;PF13445;PF13923; PF00106;PF01370;PF08659;PF13561;PF23441	-
+Dataset_4_Combined_Section_Nigri	OG0011006	Shell	2/8	12/14	Global	0.00832	CUT6; LGD1; RINO2	Acetyl-CoA carboxylase; Inositol-3-phosphate synthase 1; L-galactonate dehydratase	PF00171; PF00450; PF01053;PF30496	-
+Dataset_4_Combined_Section_Nigri	OG0011010	Shell	8/8	6/14	South_Africa	0.01771	ISU1	iron-binding protein; tRNA-Gly	PF00085;PF00462; PF00106;PF01370;PF08659;PF13561; PF00190	-
+Dataset_4_Combined_Section_Nigri	OG0011012	Shell	8/8	6/14	South_Africa	0.01771	FDH1; IDH1; PCB4	formate dehydrogenase (NAD+); isocitrate dehydrogenase (NAD(+)) idh1; orotate phosphoribosyltransferase	PF00107;PF08240; PF00156; PF00180	-
+Dataset_4_Combined_Section_Nigri	OG0011013	Shell	2/8	12/14	Global	0.00832	DPM1	dolichol-P-mannose synthesis; tRNA-Ile	PF00043;PF13409;PF13410; PF00400;PF12894;PF24807; PF00400;PF23098;PF24807	-
+Dataset_4_Combined_Section_Nigri	OG0011019	Shell	8/8	5/14	South_Africa	0.00552	-	Hypothetical protein	PF00083;PF07690; PF00097;PF13445;PF13923; PF02545	-
+Dataset_4_Combined_Section_Nigri	OG0011028	Shell	8/8	6/14	South_Africa	0.01771	ISN1	IMP 5'-nucleotidase; tRNA-Leu	PF00067;PF00175;PF00258;PF00667; PF00075;PF01693; PF00172;PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0011029	Shell	8/8	6/14	South_Africa	0.01771	-	Hypothetical protein	PF00023;PF12796;PF13606; PF00179; PF00871	-
+Dataset_4_Combined_Section_Nigri	OG0011031	Shell	8/8	6/14	South_Africa	0.01771	ARO2; GPI14; SEC24	COPII subunit; GPI mannosyltransferase 1; bifunctional chorismate synthase/riboflavin reductase [NAD(P)H] aro2	PF00107;PF00698;PF08240;PF08241;PF08242;PF13489;PF13602;PF13649;PF13847;PF14765;PF21089; PF00248; PF00626;PF04810;PF04811;PF04815;PF08033	-
+Dataset_4_Combined_Section_Nigri	OG0011032	Shell	8/8	6/14	South_Africa	0.01771	ALG14	UDP-N-acetylglucosamine transferase subunit	PF00067; PF00069;PF07714;PF25421; PF00109;PF00501;PF00550;PF00668;PF00698;PF01370;PF02801;PF07993;PF08659;PF14765;PF16197;PF21089;PF22336;PF22621;PF23114	-
+Dataset_4_Combined_Section_Nigri	OG0011035	Shell	8/8	6/14	South_Africa	0.01771	NOP7	mRNA-binding ribosome synthesis protein nop7	PF00083;PF07690; PF00326;PF01738;PF07859;PF08840;PF20434; PF00439	-
+Dataset_4_Combined_Section_Nigri	OG0011038	Shell	8/8	6/14	South_Africa	0.01771	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637;PF13857; PF00149;PF16891; PF00583;PF00933;PF32483	-
+Dataset_4_Combined_Section_Nigri	OG0011043	Shell	2/8	12/14	Global	0.00832	RPS23	40S ribosomal protein S23	PF00004;PF05496;PF07728;PF16193;PF38774; PF00164; PF00225;PF16796	-
+Dataset_4_Combined_Section_Nigri	OG0011050	Shell	2/8	12/14	Global	0.00832	DPH1	Diphthamide biosynthesis protein 1	PF00022; PF00106;PF00550;PF08659; PF00169;PF08174;PF29106	-
+Dataset_4_Combined_Section_Nigri	OG0011065	Shell	8/8	6/14	South_Africa	0.01771	-	Hypothetical protein	PF00005; PF00144; PF00172;PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0011067	Shell	8/8	6/14	South_Africa	0.01771	GCH1_1; GGC1; SNX4	GTP cyclohydrolase 1; Mitochondrial GTP/GDP carrier protein 1; intercellular trafficking and secretion	PF00085;PF05903;PF08324; PF00150; PF00153	-
+Dataset_4_Combined_Section_Nigri	OG0011068	Shell	8/8	6/14	South_Africa	0.01771	AA9A; ERG8	AA9 lytic polysaccharide monooxygenase A; phosphomevalonate kinase	PF00172;PF04082;PF53409; PF00288; PF00464	-
+Dataset_4_Combined_Section_Nigri	OG0011069	Shell	8/8	5/14	South_Africa	0.00552	-	tRNA-Met	PF00005;PF01061;PF06422; PF00025;PF00071;PF08477; PF00107;PF08240	-
+Dataset_4_Combined_Section_Nigri	OG0011070	Shell	8/8	6/14	South_Africa	0.01771	SET2; SYF1	histone methyltransferase set2; pre-mRNA-splicing factor syf1; tRNA-Gly	PF00083; PF00172;PF04082; PF00856;PF08236;PF17907	-
+Dataset_4_Combined_Section_Nigri	OG0011071	Shell	8/8	5/14	South_Africa	0.00552	HCR1; PGK1	Translation initiation factor 3 subunit J component; phosphoglycerate kinase; tRNA-Ser	PF00067; PF00162; PF00617;PF00618	-
+Dataset_4_Combined_Section_Nigri	OG0011072	Shell	8/8	5/14	South_Africa	0.00552	TOM70	TOM (translocase of outer membrane) complex component	PF00004;PF08740;PF25426; PF00056;PF02866; PF00080	-
+Dataset_4_Combined_Section_Nigri	OG0011073	Shell	8/8	5/14	South_Africa	0.00552	GSK1; MRP2; RAD5	40S ribosomal protein mrp2, mitochondrial; DNA helicase rad5; Glycogen synthase kinase 1	PF00069;PF07714; PF00176;PF00271;PF08797;PF24975; PF00253	-
+Dataset_4_Combined_Section_Nigri	OG0011078	Shell	2/8	11/14	Global	0.02601	-	Hypothetical protein	PF00036;PF00153;PF13202;PF13405;PF13499;PF13833; PF00106;PF08659; PF00248	-
+Dataset_4_Combined_Section_Nigri	OG0011079	Shell	2/8	11/14	Global	0.02601	CSR1; YOS9	Protein OS-9; phosphatidylinositol transfer protein csr1	PF00067; PF00152;PF03171;PF14226; PF00160	-
+Dataset_4_Combined_Section_Nigri	OG0011080	Shell	8/8	5/14	South_Africa	0.00552	MCM5	minichromosome maintenance protein 5	PF00328; PF00493;PF07728;PF14551;PF17207;PF17855;PF21933; PF01008	-
+Dataset_4_Combined_Section_Nigri	OG0011084	Shell	8/8	5/14	South_Africa	0.00552	RPL20B	60S ribosomal protein L20B	PF00120; PF00564;PF00571; PF00899	-
+Dataset_4_Combined_Section_Nigri	OG0011091	Shell	8/8	5/14	South_Africa	0.00552	RNR2; RPL9B; RRG9	60S ribosomal protein L9B; Required for respiratory growth protein 9 mitochondrial; Ribonucleotide-diphosphate reductase (RNR), small subunit	PF00069;PF07714; PF00176;PF00271;PF04851;PF14773;PF25806; PF00268	-
+Dataset_4_Combined_Section_Nigri	OG0011093	Shell	8/8	5/14	South_Africa	0.00552	GNG1	Guanine nucleotide-binding protein subunit gamma; tRNA-Gly	PF00109;PF00550;PF00698;PF02801;PF16073; PF00270; PF00400;PF23414	-
+Dataset_4_Combined_Section_Nigri	OG0011094	Shell	8/8	5/14	South_Africa	0.00552	ARO2; SAR1	COPII coat GTPase; bifunctional chorismate synthase/riboflavin reductase [NAD(P)H] aro2; tRNA-Glu	PF00025;PF00071;PF01926;PF08477;PF09439; PF00083;PF07690; PF01264	-
+Dataset_4_Combined_Section_Nigri	OG0011098	Shell	8/8	5/14	South_Africa	0.00552	-	Hypothetical protein	PF00106;PF13561; PF00560;PF12799;PF13855; PF00933;PF01915;PF14310	-
+Dataset_4_Combined_Section_Nigri	OG0011106	Shell	8/8	5/14	South_Africa	0.00552	NOP9	Nucleolar protein 9; tRNA-Ile	PF00005;PF06472; PF00069;PF07714; PF00153	-
+Dataset_4_Combined_Section_Nigri	OG0011108	Shell	1/8	9/14	Global	0.03096	-	Hypothetical protein	PF00023;PF03009;PF12796;PF13637;PF25329; PF00097;PF00628;PF13639; PF00155	-
+Dataset_4_Combined_Section_Nigri	OG0011115	Shell	8/8	5/14	South_Africa	0.00552	ARP3	Actin-related protein 3	PF00022; PF00172; PF00172;PF54597	-
+Dataset_4_Combined_Section_Nigri	OG0011116	Shell	7/8	4/14	South_Africa	0.02374	LGD1	L-galactonate dehydratase	PF00561;PF12146;PF12697; PF00561;PF12697; PF00970	-
+Dataset_4_Combined_Section_Nigri	OG0011122	Shell	8/8	5/14	South_Africa	0.00552	-	Hypothetical protein	PF00023;PF03009;PF12796;PF13637;PF25329; PF00106;PF08659;PF13561; PF00107;PF08240;PF13602	-
+Dataset_4_Combined_Section_Nigri	OG0011125	Shell	0/8	10/14	Global	0.00169	GAL4_4; LAP1	Leucine aminopeptidase 1; transcription factor	PF00023;PF12796;PF13606; PF00067; PF00106;PF08659;PF13561	-
+Dataset_4_Combined_Section_Nigri	OG0011130	Shell	0/8	13/14	Global	3e-05	-	tRNA-Glu	PF00067; PF00172;PF11951; PF00398;PF08241	-
+Dataset_4_Combined_Section_Nigri	OG0011140	Shell	8/8	5/14	South_Africa	0.00552	FSL5; TRM6	Trans-enoyl reductase fsl5; tRNA (adenine(58)-N(1))-methyltransferase non-catalytic subunit trm6	PF00070;PF00355;PF07992;PF14759; PF00135;PF20434; PF00149	-
+Dataset_4_Combined_Section_Nigri	OG0011143	Shell	1/8	12/14	Global	0.00149	CHL1; UBC1	ATP-dependent DNA helicase chl1; Ubiquitin-conjugating enzyme E2 1	PF00132;PF00483;PF12804;PF25087; PF00169;PF16016;PF16746; PF00179	-
+Dataset_4_Combined_Section_Nigri	OG0011153	Shell	8/8	5/14	South_Africa	0.00552	NOG2	GTPase required for pre-60S ribosomal subunit nuclear export and maturation	PF00018;PF00130;PF00611;PF14604; PF00026;PF14543; PF00117	-
+Dataset_4_Combined_Section_Nigri	OG0011162	Shell	8/8	5/14	South_Africa	0.00552	SPE3	putrescine aminopropyltransferase	PF00097;PF02148;PF07576;PF13639; PF00439; PF00782;PF14671;PF22785	-
+Dataset_4_Combined_Section_Nigri	OG0011163	Shell	8/8	5/14	South_Africa	0.00552	TIF35	tRNA-Phe; translation initiation factor eIF3 subunit g	PF00013; PF00067; PF00076;PF12353	-
+Dataset_4_Combined_Section_Nigri	OG0011165	Shell	8/8	5/14	South_Africa	0.00552	-	Hypothetical protein	PF00319; PF00320;PF07573;PF08550; PF00485;PF14681	-
+Dataset_4_Combined_Section_Nigri	OG0011167	Shell	8/8	4/14	South_Africa	0.00169	NCS2; RHP51	RecA recombinase Rhp51; cytoplasmic tRNA 2-thiolation protein 2; tRNA-Ala	PF00145;PF00271; PF00154;PF08423;PF13481;PF14520; PF00293	-
+Dataset_4_Combined_Section_Nigri	OG0011168	Shell	8/8	4/14	South_Africa	0.00169	INT6	eukaryotic translation initiation factor 3 subunit E	PF00149; PF00324;PF13520; PF00400;PF04494;PF08513	-
+Dataset_4_Combined_Section_Nigri	OG0011174	Shell	8/8	4/14	South_Africa	0.00169	MUS18	UV-damage endonuclease	PF00135;PF20434; PF00378; PF00732;PF05199	-
+Dataset_4_Combined_Section_Nigri	OG0011197	Shell	8/8	4/14	South_Africa	0.00169	ERG25B	Methylsterol monooxygenase erg25B	PF00043;PF02798;PF13409;PF13410;PF13417;PF14497; PF00046;PF05920; PF01370;PF13460	-
+Dataset_4_Combined_Section_Nigri	OG0011198	Shell	7/8	5/14	South_Africa	0.03096	HTZ1	histone H2A.Z	PF00005;PF00664; PF00125;PF00808;PF16211; PF00144;PF11954	-
+Dataset_4_Combined_Section_Nigri	OG0011203	Shell	8/8	4/14	South_Africa	0.00169	RPC82; RPL37	60S ribosomal protein L37; RNA polymerase III subunit C82	PF00005;PF01061; PF00063;PF00173;PF01644;PF03142;PF08766;PF13632;PF13641;PF33119; PF00172	-
+Dataset_4_Combined_Section_Nigri	OG0011205	Shell	0/8	12/14	Global	0.00014	PYR7_2; SIN4	CTP synthase; mediator complex subunit	PF00043;PF02798;PF13410;PF14497; PF00069;PF07714; PF00117;PF06418;PF07722	-
+Dataset_4_Combined_Section_Nigri	OG0011215	Shell	7/8	5/14	South_Africa	0.03096	-	tRNA-Ala	PF00023;PF12796;PF13606;PF13637;PF13857;PF24883; PF00067; PF00326;PF01738;PF07859;PF08840;PF20434	-
+Dataset_4_Combined_Section_Nigri	OG0011216	Shell	8/8	4/14	South_Africa	0.00169	NOP56	snoRNP complex protein nop56; tRNA-Thr	PF01040; PF01798;PF08156; PF04433	-
+Dataset_4_Combined_Section_Nigri	OG0011218	Shell	0/8	10/14	Global	0.00169	-	Hypothetical protein	PF00106;PF00109;PF00550;PF00698;PF02801;PF08240;PF08659;PF13602;PF14765;PF16197;PF21089;PF23114; PF01565;PF08031;PF53302; PF03949	-
+Dataset_4_Combined_Section_Nigri	OG0011224	Shell	1/8	9/14	Global	0.03096	-	Hypothetical protein	PF00018;PF00564;PF00787; PF00023;PF12796;PF13606;PF13637;PF13857; PF00072;PF00360;PF00512;PF01590;PF02518;PF08446	-
+Dataset_4_Combined_Section_Nigri	OG0011252	Shell	7/8	5/14	South_Africa	0.03096	-	tRNA-Met	PF00067; PF00106;PF13561; PF00120;PF04909	-
+Dataset_4_Combined_Section_Nigri	OG0011256	Shell	0/8	12/14	Global	0.00014	KAP1	Adenylyl-sulfate kinase (APS kinase)	PF00010; PF00043;PF00647;PF02798;PF13410; PF00069;PF07714	-
+Dataset_4_Combined_Section_Nigri	OG0011258	Shell	0/8	11/14	Global	0.00103	-	tRNA-iMet	PF00172;PF11951; PF00232; PF00250	-
+Dataset_4_Combined_Section_Nigri	OG0011273	Shell	7/8	5/14	South_Africa	0.03096	UBA4	Urmylation protein	PF00083;PF07690; PF00400;PF00646;PF12937; PF00581;PF00899	-
+Dataset_4_Combined_Section_Nigri	OG0011281	Shell	8/8	3/14	South_Africa	0.00103	STE20	signal transducing kinase of the PAK	PF00069;PF00786;PF07714; PF00076;PF13865; PF00149	-
+Dataset_4_Combined_Section_Nigri	OG0011291	Shell	1/8	9/14	Global	0.03096	KAP2	putative cell surface ferric reductase kap2; tRNA-Gln	PF00106;PF08659;PF13561; PF00890;PF01266;PF16901; PF01794;PF08022;PF08030	-
+Dataset_4_Combined_Section_Nigri	OG0011299	Shell	8/8	3/14	South_Africa	0.00103	MRPL51	39S ribosomal protein L51, mitochondrial	PF00076; PF00107;PF08240; PF02696	-
+Dataset_4_Combined_Section_Nigri	OG0011329	Shell	8/8	3/14	South_Africa	0.00103	ARG1; ERG6	Delta(24)-sterol C-methyltransferase; argininosuccinate synthetase	PF00646; PF00764;PF20979; PF01135;PF02353;PF08241;PF08242;PF08498;PF13489;PF13649;PF13847	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_4_Combined_Section_Nigri	OG0011333	Shell	8/8	3/14	South_Africa	0.00103	GNG1; YSH1	Guanine nucleotide-binding protein subunit gamma; endoribonuclease ysh1	PF00583;PF00933;PF32483; PF00631; PF00753;PF07521;PF10996;PF11718;PF16661;PF23023	-
+Dataset_4_Combined_Section_Nigri	OG0011349	Shell	0/8	11/14	Global	0.00103	MRPL33	39S ribosomal protein L33, mitochondrial	PF00096;PF04082;PF12874; PF00172; PF00327	-
+Dataset_4_Combined_Section_Nigri	OG0011356	Shell	7/8	4/14	South_Africa	0.02374	ERG7A; PYR7_1	CTP synthase; Lanosterol synthase erg7A	PF00172; PF00432;PF13243;PF13249; PF00447	-
+Dataset_4_Combined_Section_Nigri	OG0011364	Shell	7/8	4/14	South_Africa	0.02374	VRTR1	Transcription factor vrtR1	PF00067; PF00172;PF04082; PF00295	-
+Dataset_4_Combined_Section_Nigri	OG0011367	Shell	8/8	3/14	South_Africa	0.00103	MTR4; PRX1_1; PYR5	ATP-dependent RNA helicase mtr4; orotidine-5'-phosphate decarboxylase; peroxiredoxin 1	PF00004;PF08740;PF25426; PF00025;PF00071;PF08477; PF00270;PF00271;PF04851;PF08148;PF13234;PF21408;PF22527	-
+Dataset_4_Combined_Section_Nigri	OG0011370	Shell	8/8	3/14	South_Africa	0.00103	ERG24B	Delta(14)-sterol reductase erg24B; tRNA-Tyr	PF00248; PF00616;PF37767; PF01222	-
+Dataset_4_Combined_Section_Nigri	OG0011371	Shell	8/8	3/14	South_Africa	0.00103	ATG9; LAP1; NUO78	Leucine aminopeptidase 1; NADH dehydrogenase (ubiquinone) 78K chain precursor, 5-prime end; Restriction of telomere capping protein 5	PF00107;PF08240;PF13602; PF00111;PF00384;PF09326;PF10588;PF13510;PF22117;PF22151; PF00152	-
+Dataset_4_Combined_Section_Nigri	OG0011378	Shell	6/8	3/14	South_Africa	0.02601	EIF1AX	Eukaryotic translation initiation factor 1A, X-chromosomal	PF01176; PF01494; PF01522;PF38489	-
+Dataset_4_Combined_Section_Nigri	OG0011380	Shell	7/8	3/14	South_Africa	0.00619	CPA1; HMG1	3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase isozyme; Multifunctional pyrimidine synthesis protein CAD	PF00069;PF07714; PF00117;PF00988; PF00208;PF02812	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_4_Combined_Section_Nigri	OG0011382	Shell	7/8	2/14	South_Africa	0.00149	COX17_2	Cytochrome c oxidase copper chaperone	PF00072;PF00512;PF00989;PF02518;PF08448;PF13426; PF00150; PF01187	-
+Dataset_4_Combined_Section_Nigri	OG0011387	Shell	8/8	2/14	South_Africa	0.00014	COG6	Golgi transport complex subunit 6	PF00096;PF12874; PF00400;PF00646;PF12937; PF00962	-
+Dataset_4_Combined_Section_Nigri	OG0011389	Shell	8/8	2/14	South_Africa	0.00014	FMA1_1	Methionine aminopeptidase 1	PF00484;PF32257; PF00557; PF00636;PF14622	-
+Dataset_4_Combined_Section_Nigri	OG0011391	Shell	0/8	10/14	Global	0.00169	MRP2	40S ribosomal protein mrp2, mitochondrial	PF00106;PF08659;PF13561; PF00253; PF00702;PF13419	-
+Dataset_4_Combined_Section_Nigri	OG0011400	Shell	6/8	3/14	South_Africa	0.02601	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637; PF03151; PF03371	-
+Dataset_4_Combined_Section_Nigri	OG0011405	Shell	8/8	2/14	South_Africa	0.00014	DLH1_1; PRM1; RPL9B	60S ribosomal protein L9B; carboxymethylenebutenolidase; plasma membrane fusion protein prm1	PF00154;PF06745;PF08423;PF14520; PF00172;PF36185; PF00199;PF06628	-
+Dataset_4_Combined_Section_Nigri	OG0011418	Shell	1/8	9/14	Global	0.03096	-	tRNA-Gly	PF00004; PF00067; PF00075	-
+Dataset_4_Combined_Section_Nigri	OG0011421	Shell	0/8	10/14	Global	0.00169	-	Hypothetical protein	PF00023;PF03009;PF12796;PF13637;PF25329; PF00106;PF08659;PF13561; PF00172	-
+Dataset_4_Combined_Section_Nigri	OG0011427	Shell	0/8	10/14	Global	0.00169	NSA2; SPE3	Ribosome bioproteinsis protein; putrescine aminopropyltransferase; tRNA-Asp	PF00491; PF00888;PF10557;PF26557; PF01201	-
+Dataset_4_Combined_Section_Nigri	OG0011433	Shell	0/8	10/14	Global	0.00169	AA13	Lytic polysaccharide monooxygenase aa13	PF02668; PF03067; PF03330	-
+Dataset_4_Combined_Section_Nigri	OG0011442	Shell	0/8	10/14	Global	0.00169	GWT1	Glucosaminyl phosphatidylinositol (GlcN-PI) nositol acylation protein	PF00005;PF01061;PF06422; PF00579; PF02338;PF21403;PF24560	-
+Dataset_4_Combined_Section_Nigri	OG0011446	Shell	0/8	10/14	Global	0.00169	HTZ1	histone H2A.Z	PF00067; PF00083;PF07690; PF00098	-
+Dataset_4_Combined_Section_Nigri	OG0011470	Shell	7/8	3/14	South_Africa	0.00619	-	Hypothetical protein	PF00023;PF03009;PF12796;PF13637;PF25329; PF00107;PF08240;PF13602; PF01663	-
+Dataset_4_Combined_Section_Nigri	OG0011473	Shell	7/8	3/14	South_Africa	0.00619	HSV2	Phosphatidylinositol 3,5-bisphosphate-binding protein; tRNA-Tyr	PF00004; PF00172; PF00400;PF21032	-
+Dataset_4_Combined_Section_Nigri	OG0011476	Shell	8/8	2/14	South_Africa	0.00014	-	tRNA-Met	PF00004; PF00293; PF00702	-
+Dataset_4_Combined_Section_Nigri	OG0011477	Shell	7/8	3/14	South_Africa	0.00619	-	Hypothetical protein	PF00221; PF00505; PF11905	-
+Dataset_4_Combined_Section_Nigri	OG0011478	Shell	8/8	2/14	South_Africa	0.00014	ERG12	Mevalonate kinase; tRNA-Glu	PF00012;PF06723; PF00155; PF00288	-
+Dataset_4_Combined_Section_Nigri	OG0011479	Shell	7/8	3/14	South_Africa	0.00619	CCT3; RPL43A; TMP1	60S ribosomal protein L43A; T-complex protein 1 subunit gamma; Thymidylate synthase	PF00025;PF00503; PF00118; PF00303	-
+Dataset_4_Combined_Section_Nigri	OG0011482	Shell	8/8	1/14	South_Africa	3e-05	-	Hypothetical protein	PF00320;PF00989;PF08447;PF53470; PF00646;PF12937; PF00732;PF05199	-
+Dataset_4_Combined_Section_Nigri	OG0011484	Shell	0/8	9/14	Global	0.00552	BFR2; MRS2; PTR3	SPS-sensor component ptr3; magnesium ion transporter; rRNA-processing protein bfr2	PF00702;PF12710;PF38154; PF00899;PF09358;PF10585;PF16190;PF16191; PF08164;PF13339	-
+Dataset_4_Combined_Section_Nigri	OG0011485	Shell	6/8	3/14	South_Africa	0.02601	-	tRNA-Ser	PF00069;PF07714; PF00106;PF08659;PF13561; PF00132;PF14602	-
+Dataset_4_Combined_Section_Nigri	OG0011486	Shell	6/8	3/14	South_Africa	0.02601	-	Hypothetical protein	PF00173;PF00174;PF00175;PF00970;PF03404; PF00443;PF13423; PF01494;PF07976	-
+Dataset_4_Combined_Section_Nigri	OG0011490	Shell	8/8	1/14	South_Africa	3e-05	-	Hypothetical protein	PF00533; PF07992;PF13450; PF10186	-
+Dataset_4_Combined_Section_Nigri	OG0011491	Shell	8/8	1/14	South_Africa	3e-05	NDK1	nucleoside diphosphate kinase	PF00069;PF07714; PF00334; PF00575;PF03876	-
+Dataset_4_Combined_Section_Nigri	OG0011492	Shell	8/8	1/14	South_Africa	3e-05	-	tRNA-Arg	PF00069;PF07714; PF00397; PF01328	-
+Dataset_4_Combined_Section_Nigri	OG0011493	Shell	8/8	1/14	South_Africa	3e-05	ARF6; RGT1	ADP-ribosylation factor, Arf Arf6; Glucose-responsive transcription factor; tRNA-Pro	PF00025;PF00071;PF04670;PF08477;PF09439; PF00439;PF17035; PF00481	-
+Dataset_4_Combined_Section_Nigri	OG0011494	Shell	8/8	1/14	South_Africa	3e-05	CDC4; HSP78	SCF ubiquitin ligase complex subunit cdc4; chaperone ATPase hsp78	PF00004;PF07724;PF07728;PF10431;PF17871; PF00752;PF00867;PF18380; PF03807;PF14748	-
+Dataset_4_Combined_Section_Nigri	OG0011500	Shell	8/8	1/14	South_Africa	3e-05	ERG5; MPH1; TMA22	3'-5' DNA helicase; RNA polymerase C-22 sterol desaturase; Translation machinery-associated protein 22	PF00067; PF00069;PF07714; PF00205;PF02775;PF02776	Polyene_Ergosterol_Erg3_Erg6_Hmg1
+Dataset_4_Combined_Section_Nigri	OG0011502	Shell	8/8	1/14	South_Africa	3e-05	SDS23	cell separation during budding	PF00106;PF08659;PF13561; PF00319; PF00571	-
+Dataset_4_Combined_Section_Nigri	OG0011503	Shell	6/8	3/14	South_Africa	0.02601	GDI1; SDS22	Protein phosphatase 1 regulatory subunit sds22; Rab GDP dissociation inhibitor alpha	PF00005;PF12698; PF00076;PF14570; PF00560;PF12799	-
+Dataset_4_Combined_Section_Nigri	OG0011510	Shell	7/8	2/14	South_Africa	0.00149	-	Hypothetical protein	PF00013;PF00098;PF16275;PF22675; PF00083; PF00400;PF01764	-
+Dataset_4_Combined_Section_Nigri	OG0011518	Shell	8/8	1/14	South_Africa	3e-05	NSA2	Ribosome bioproteinsis protein; tRNA-Ser	PF00400; PF01201; PF01480	-
+Dataset_4_Combined_Section_Nigri	OG0011519	Shell	6/8	3/14	South_Africa	0.02601	-	Hypothetical protein	PF00382;PF07741; PF00385; PF02985;PF13513	-
+Dataset_4_Combined_Section_Nigri	OG0011520	Shell	8/8	1/14	South_Africa	3e-05	MRD1	Multiple RNA-binding domain-containing protein 1; tRNA-Arg	PF00076;PF13893; PF00107;PF08240;PF13602; PF01507	-
+Dataset_4_Combined_Section_Nigri	OG0011530	Shell	8/8	1/14	South_Africa	3e-05	MDV1; PPP2R5D	Mitochondrial fission protein; Serine/threonine-protein phosphatase 2A 56 kDa regulatory subunit delta isoform	PF00266;PF03473;PF03476; PF00400;PF53477; PF01603	-
+Dataset_4_Combined_Section_Nigri	OG0011532	Shell	6/8	3/14	South_Africa	0.02601	-	Hypothetical protein	PF00704; PF00857; PF03659	-
+Dataset_4_Combined_Section_Nigri	OG0011555	Shell	0/8	9/14	Global	0.00552	CHI2; UBC2	Chitinase 2; Ubiquitin-conjugating enzyme E2 2	PF00067; PF00172; PF00179	-
+Dataset_4_Combined_Section_Nigri	OG0011559	Shell	6/8	3/14	South_Africa	0.02601	ERG10A; PYR8	Acetyl-CoA acetyltransferase erg10A, mitochondrial; L-lactate dehydrogenase	PF00096; PF00108;PF02803; PF00398;PF08241	-
+Dataset_4_Combined_Section_Nigri	OG0011560	Shell	0/8	9/14	Global	0.00552	NOP56; TPC1	mitochondrial thiamine pyrophosphate transporter; snoRNP complex protein nop56	PF00083;PF07690; PF00150;PF03442; PF00153	-
+Dataset_4_Combined_Section_Nigri	OG0011573	Shell	0/8	9/14	Global	0.00552	GAR1_1	H/ACA snoRNP pseudouridylase subunit	PF00248; PF00753;PF16123; PF01423	-
+Dataset_4_Combined_Section_Nigri	OG0011595	Shell	7/8	2/14	South_Africa	0.00149	GUF1; MVP1; PPI1	Sorting nexin mvp1; Translation factor guf1 mitochondrial; cyclophilin peptidyl-prolyl cis-trans isomerase Cyp2	PF00009;PF00071;PF00679;PF03144;PF06421;PF14492; PF00027;PF00916;PF01740; PF00106;PF13561;PF23441	-
+Dataset_4_Combined_Section_Nigri	OG0011596	Shell	8/8	1/14	South_Africa	3e-05	-	Hypothetical protein	PF00005;PF01061;PF06422;PF14510; PF00172;PF30880; PF01553;PF19277	-
+Dataset_4_Combined_Section_Nigri	OG0011599	Shell	7/8	1/14	South_Africa	0.00035	-	Hypothetical protein	PF00172;PF11951; PF00838; PF01369;PF09324;PF12783;PF16213;PF20252;PF38384	-
+Dataset_4_Combined_Section_Nigri	OG0011602	Shell	0/8	8/14	Global	0.01771	CLA4; DMC1	Meiotic recombination protein dmc1; Protein kinase	PF00152;PF01336; PF00775;PF04444; PF05768	-
+Dataset_4_Combined_Section_Nigri	OG0011612	Shell	6/8	2/14	South_Africa	0.00832	-	Hypothetical protein	PF00092;PF08487;PF13519;PF13757;PF13768;PF47660; PF00270;PF00271;PF04408;PF07717;PF21010; PF01284	-
+Dataset_4_Combined_Section_Nigri	OG0011627	Shell	0/8	8/14	Global	0.01771	-	Hypothetical protein	PF00083;PF07690; PF00172;PF04082; PF00400;PF02138;PF13385;PF14844;PF23295	-
+Dataset_4_Combined_Section_Nigri	OG0011628	Shell	6/8	2/14	South_Africa	0.00832	-	Hypothetical protein	PF00097;PF13445;PF13923; PF02181; PF02225;PF04253;PF04389	-
+Dataset_4_Combined_Section_Nigri	OG0011650	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF00394;PF07731;PF07732; PF00621;PF00780;PF15405;PF23582; PF01926;PF02824;PF16897	-
+Dataset_4_Combined_Section_Nigri	OG0011655	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF00153; PF01116; PF01494;PF13450	-
+Dataset_4_Combined_Section_Nigri	OG0011656	Shell	0/8	8/14	Global	0.01771	-	tRNA-Gln	PF00107;PF08240;PF13602; PF02386; PF04681	-
+Dataset_4_Combined_Section_Nigri	OG0011657	Shell	6/8	2/14	South_Africa	0.00832	-	Hypothetical protein	PF00732;PF05199; PF09692; PF11500	-
+Dataset_4_Combined_Section_Nigri	OG0011667	Shell	0/8	8/14	Global	0.01771	-	tRNA-Ala	PF00005;PF00664; PF00106;PF08659;PF13561; PF00226	-
+Dataset_4_Combined_Section_Nigri	OG0011668	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF01965; PF04525; PF08159;PF25121	-
+Dataset_4_Combined_Section_Nigri	OG0011691	Shell	6/8	2/14	South_Africa	0.00832	URK1	Uridine kinase	PF01159; PF01988; PF04371	-
+Dataset_4_Combined_Section_Nigri	OG0011692	Shell	6/8	2/14	South_Africa	0.00832	NSA2; PRE6	Proteasome subunit alpha type-4; Ribosome bioproteinsis protein	PF00076; PF00107;PF08240; PF00173;PF00441;PF02770;PF02771;PF08028	-
+Dataset_4_Combined_Section_Nigri	OG0011708	Shell	6/8	2/14	South_Africa	0.00832	MCM2; NEG1	Endo-1,6-beta-D-glucanase neg1; MCM DNA helicase complex subunit	PF00067; PF00067;PF00175;PF00258;PF00667; PF00227;PF10584	-
+Dataset_4_Combined_Section_Nigri	OG0011709	Shell	6/8	0/14	South_Africa	0.00038	TIM21	mitochondrial import inner membrane translocase subunit tim21	PF00023;PF12796;PF13606;PF13637;PF13857; PF00069; PF00856	-
+Dataset_4_Combined_Section_Nigri	OG0011710	Shell	0/8	7/14	Global	0.02247	CAF17	ccr4 associated factor	PF00135; PF01042; PF03381	-
+Dataset_4_Combined_Section_Nigri	OG0011712	Shell	6/8	1/14	South_Africa	0.00235	-	Hypothetical protein	PF00153; PF00732;PF05199; PF03835;PF10403;PF10404;PF10405	-
+Dataset_4_Combined_Section_Nigri	OG0011714	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF01791; PF02627; PF04427	-
+Dataset_4_Combined_Section_Nigri	OG0011716	Shell	6/8	1/14	South_Africa	0.00235	SEY1	Dynamin-like GTPase that mediates homotypic ER fusion	PF00107;PF08240;PF16912; PF00583;PF13302;PF13420; PF05879;PF20428	-
+Dataset_4_Combined_Section_Nigri	OG0011735	Shell	6/8	1/14	South_Africa	0.00235	-	tRNA-Phe	PF00004;PF01426;PF13191;PF13401;PF21312;PF22606; PF00069;PF02149;PF07714; PF02045	-
+Dataset_4_Combined_Section_Nigri	OG0011748	Shell	0/8	7/14	Global	0.02247	CFT1	mRNA cleavage and polyadenylation factor subunit	PF01026; PF03178;PF10433;PF23726; PF03372	-
+Dataset_4_Combined_Section_Nigri	OG0011763	Shell	0/8	7/14	Global	0.02247	-	tRNA-Leu	PF01218; PF10075; PF11913	-
+Dataset_4_Combined_Section_Nigri	OG0011777	Shell	0/8	7/14	Global	0.02247	PPT1	Palmitoyl-protein thioesterase 1	PF00149;PF08321; PF00324;PF13520; PF00583;PF13302;PF13420	-
+Dataset_4_Combined_Section_Nigri	OG0011780	Shell	0/8	7/14	Global	0.02247	APT1	adenine phosphoribosyltransferase	PF00004;PF05496;PF07728;PF12002;PF16193;PF38774; PF00156; PF00571	-
+Dataset_4_Combined_Section_Nigri	OG0011782	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF00036;PF13202;PF13405;PF13499;PF13833; PF00083; PF00171	-
+Dataset_4_Combined_Section_Nigri	OG0011784	Shell	0/8	7/14	Global	0.02247	MNT1; VMA16	Glycolipid 2-alpha-mannosyltransferase 1; H(+)-transporting V0 sector ATPase subunit c''	PF00106;PF08659;PF13561; PF00137; PF00501;PF23562	-
+Dataset_4_Combined_Section_Nigri	OG0011786	Shell	0/8	7/14	Global	0.02247	URG1_2	Uracil-regulated protein 1	PF00106;PF01370;PF08659;PF13561; PF00587;PF02403; PF00925;PF12471	-
+Dataset_4_Combined_Section_Nigri	OG0011788	Shell	0/8	7/14	Global	0.02247	RRP3	ribosomal RNA processing protein	PF00270;PF00271;PF04851; PF01764; PF04628	-
+Dataset_4_Combined_Section_Nigri	OG0011789	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF00097;PF13639;PF13923;PF17123;PF43946; PF00400;PF08799; PF00856	-
+Dataset_4_Combined_Section_Nigri	OG0011790	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF00709; PF00881; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0011791	Shell	0/8	7/14	Global	0.02247	-	Hypothetical protein	PF01466;PF03931; PF03169; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0011843	Shell	6/8	1/14	South_Africa	0.00235	-	Hypothetical protein	PF00106;PF01370;PF08659;PF13561;PF23441; PF00533;PF03031; PF10471	-
+Dataset_4_Combined_Section_Nigri	OG0011848	Shell	6/8	1/14	South_Africa	0.00235	MDR1_1	GTPase-activating protein	PF00005;PF00664; PF00153; PF00172	-
+Dataset_4_Combined_Section_Nigri	OG0011851	Shell	7/8	0/14	South_Africa	5e-05	-	Hypothetical protein	PF00179; PF00903; PF01095	-
+Dataset_4_Combined_Section_Nigri	OG0011861	Shell	5/8	1/14	South_Africa	0.01088	-	Hypothetical protein	PF00226; PF17389;PF17390;PF33331; PF30387	-
+Dataset_4_Combined_Section_Nigri	OG0011877	Shell	5/8	1/14	South_Africa	0.01088	-	Hypothetical protein	PF00995; PF01083; PF02128;PF07504	-
+Dataset_4_Combined_Section_Nigri	OG0011880	Shell	5/8	1/14	South_Africa	0.01088	TRM6	tRNA (adenine(58)-N(1))-methyltransferase non-catalytic subunit trm6	PF00097;PF12678;PF13445;PF13639;PF13923;PF17123; PF00806; PF01282	-
+Dataset_4_Combined_Section_Nigri	OG0011913	Shell	5/8	1/14	South_Africa	0.01088	ERG1	Squalene epoxidase	PF01494;PF08491	-
+Dataset_4_Combined_Section_Nigri	OG0012006	Shell	5/8	1/14	South_Africa	0.01088	AOX1; ERG7B	Alternative oxidase, mitochondrial precursor; Lanosterol synthase erg7B	PF01786; PF08783;PF13696;PF30896; PF13243;PF13249	-
+Dataset_4_Combined_Section_Nigri	OG0012010	Shell	5/8	1/14	South_Africa	0.01088	-	Hypothetical protein	PF00854; PF01301;PF18120; PF04161	-
+Dataset_4_Combined_Section_Nigri	OG0012015	Shell	5/8	1/14	South_Africa	0.01088	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637; PF00076; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012042	Shell	5/8	1/14	South_Africa	0.01088	-	Hypothetical protein	PF00179; PF00248; PF01253;PF25304;PF26292	-
+Dataset_4_Combined_Section_Nigri	OG0012043	Shell	6/8	0/14	South_Africa	0.00038	SYB1	SNAP receptor, synaptobrevin	PF00156;PF13793;PF14572; PF00443; PF00856;PF05033	-
+Dataset_4_Combined_Section_Nigri	OG0012044	Shell	4/8	0/14	South_Africa	0.00957	-	Hypothetical protein	PF00443;PF00627;PF02148;PF22562; PF05185;PF17285;PF17286; PF12770	-
+Dataset_4_Combined_Section_Nigri	OG0012048	Shell	4/8	1/14	South_Africa	0.03934	-	Hypothetical protein	PF00025;PF00071;PF01926;PF04670;PF08477; PF00221; PF01105	-
+Dataset_4_Combined_Section_Nigri	OG0012050	Shell	4/8	1/14	South_Africa	0.03934	NUO78	NADH dehydrogenase (ubiquinone) 78K chain precursor, 5-prime end	PF00023;PF04383;PF13606;PF13637; PF00067; PF00111;PF00384;PF09326;PF10588;PF13510;PF22117;PF22151	-
+Dataset_4_Combined_Section_Nigri	OG0012053	Shell	4/8	1/14	South_Africa	0.03934	SGT12	Heat-shock protein cognate (HSC) co-chaperone sgt12	PF00026; PF00107;PF08240; PF01073;PF01370;PF04321	-
+Dataset_4_Combined_Section_Nigri	OG0012061	Shell	4/8	1/14	South_Africa	0.03934	-	tRNA-Asp	PF02353;PF08241;PF13489;PF13649;PF54592; PF02525;PF03358; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012068	Shell	4/8	1/14	South_Africa	0.03934	SIN4; TRP3_5	anthranilate synthase / indole-3-glycerol phosphate synthase; mediator complex subunit	PF00091;PF03953;PF31485; PF00290;PF00291; PF05637	-
+Dataset_4_Combined_Section_Nigri	OG0012072	Shell	4/8	1/14	South_Africa	0.03934	-	Hypothetical protein	PF00569;PF16158; PF02037; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012079	Shell	4/8	1/14	South_Africa	0.03934	PMM1	Phosphomannomutase 1	PF00400;PF04053;PF06957;PF23953; PF03332; PF06916	-
+Dataset_4_Combined_Section_Nigri	OG0012179	Shell	4/8	1/14	South_Africa	0.03934	-	Hypothetical protein	PF03177;PF08801	-
+Dataset_4_Combined_Section_Nigri	OG0012198	Shell	4/8	1/14	South_Africa	0.03934	-	tRNA-Ala; tRNA-Pro	PF00172;PF11951; PF00226;PF00684;PF01556; PF00903	-
+Dataset_4_Combined_Section_Nigri	OG0012230	Shell	4/8	1/14	South_Africa	0.03934	-	Hypothetical protein	PF01602;PF02883	-
+Dataset_4_Combined_Section_Nigri	OG0012231	Shell	4/8	1/14	South_Africa	0.03934	-	Hypothetical protein	PF00172;PF04082; PF01494; PF01979	-
+Dataset_4_Combined_Section_Nigri	OG0012232	Shell	4/8	1/14	South_Africa	0.03934	TMA22	Translation machinery-associated protein 22	PF00493;PF14551;PF17207;PF17855;PF21128; PF01253;PF21023	-
+Dataset_4_Combined_Section_Nigri	OG0012234	Shell	5/8	0/14	South_Africa	0.00213	-	Hypothetical protein	-	-
+Dataset_4_Combined_Section_Nigri	OG0012235	Shell	5/8	0/14	South_Africa	0.00213	RPT5	26S proteasome regulatory subunit 6A; tRNA-Ala	PF00004;PF07728;PF16450;PF17862;PF33043; PF06522; PF11913	-
+Dataset_4_Combined_Section_Nigri	OG0012532	Shell	4/8	0/14	South_Africa	0.00957	-	Hypothetical protein	PF00854; PF01249; PF01872	-
+Dataset_4_Combined_Section_Nigri	OG0012533	Shell	4/8	0/14	South_Africa	0.00957	CHS7	Chitin synthase, class 7	PF01644;PF08407;PF13632; PF03650; PF12271	Thermotolerance_HSP90_CellWall
+Dataset_4_Combined_Section_Nigri	OG0012534	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01231; PF10255; PF15786	-
+Dataset_4_Combined_Section_Nigri	OG0012535	Shell	4/8	0/14	South_Africa	0.00957	-	tRNA-Pro	PF00107;PF08240; PF13577	-
+Dataset_4_Combined_Section_Nigri	OG0012536	Shell	4/8	0/14	South_Africa	0.00957	-	Hypothetical protein	PF00067; PF00107;PF08240;PF13602; PF29418	-
+Dataset_4_Combined_Section_Nigri	OG0012812	Shell	3/8	0/14	South_Africa	0.03636	NOP7	mRNA-binding ribosome synthesis protein nop7	PF01648;PF22624; PF06732; PF24483	-
+Dataset_4_Combined_Section_Nigri	OG0012813	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012814	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00722; PF01915;PF14310	-
+Dataset_4_Combined_Section_Nigri	OG0012815	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00240;PF00443; PF01027	-
+Dataset_4_Combined_Section_Nigri	OG0012816	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00650;PF03765;PF43683; PF01423; PF04082	-
+Dataset_4_Combined_Section_Nigri	OG0012817	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00076; PF00561;PF00782;PF12146;PF12697; PF01266	-
+Dataset_4_Combined_Section_Nigri	OG0012818	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF02668; PF05057; PF28338	-
+Dataset_4_Combined_Section_Nigri	OG0012819	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00107;PF08240;PF13602; PF13634;PF21121	-
+Dataset_4_Combined_Section_Nigri	OG0012820	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00324;PF13520	-
+Dataset_4_Combined_Section_Nigri	OG0012821	Shell	3/8	0/14	South_Africa	0.03636	AMT16	Phospho-2-dehydro-3-deoxyheptonate aldolase amt16	PF00793; PF33274	-
+Dataset_4_Combined_Section_Nigri	OG0012822	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF03215;PF25812; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012823	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00350;PF02212; PF05920;PF33201	-
+Dataset_4_Combined_Section_Nigri	OG0012824	Shell	3/8	0/14	South_Africa	0.03636	DHH1	DExD/H-box ATP-dependent RNA helicase dhh1	PF00270;PF00271	-
+Dataset_4_Combined_Section_Nigri	OG0012825	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00070;PF07992	-
+Dataset_4_Combined_Section_Nigri	OG0012826	Shell	3/8	0/14	South_Africa	0.03636	ISN1	IMP 5'-nucleotidase	PF00891; PF05630; PF06437	-
+Dataset_4_Combined_Section_Nigri	OG0012827	Shell	3/8	0/14	South_Africa	0.03636	ASA1	ASTRA complex subunit	PF00400; PF00787;PF02204;PF13857	-
+Dataset_4_Combined_Section_Nigri	OG0012828	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01145;PF16200	-
+Dataset_4_Combined_Section_Nigri	OG0012829	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF08982; PF13881	-
+Dataset_4_Combined_Section_Nigri	OG0012830	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00009;PF00025;PF00071;PF01926;PF04670;PF08477; PF03659;PF14521; PF06500;PF12697	-
+Dataset_4_Combined_Section_Nigri	OG0012831	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00149;PF16891; PF00675;PF05193;PF16187;PF22456; PF11905	-
+Dataset_4_Combined_Section_Nigri	OG0012832	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01265; PF02383;PF12456	-
+Dataset_4_Combined_Section_Nigri	OG0012833	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01926;PF10396;PF12631; PF02441	-
+Dataset_4_Combined_Section_Nigri	OG0012834	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00705;PF02144;PF02747; PF01490; PF30968	-
+Dataset_4_Combined_Section_Nigri	OG0012835	Shell	3/8	0/14	South_Africa	0.03636	-	tRNA-Glu	PF00005;PF01061; PF05199	-
+Dataset_4_Combined_Section_Nigri	OG0012836	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00682;PF22615; PF01476	-
+Dataset_4_Combined_Section_Nigri	OG0012837	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00172	-
+Dataset_4_Combined_Section_Nigri	OG0012838	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00650;PF03765;PF13716;PF43683; PF33291	-
+Dataset_4_Combined_Section_Nigri	OG0012839	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF36743	-
+Dataset_4_Combined_Section_Nigri	OG0012840	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	-	-
+Dataset_4_Combined_Section_Nigri	OG0012841	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00004;PF22942; PF04427	-
+Dataset_4_Combined_Section_Nigri	OG0012842	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF04120	-
+Dataset_4_Combined_Section_Nigri	OG0012843	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF24866; PF33525	-
+Dataset_4_Combined_Section_Nigri	OG0012844	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00072;PF00360;PF00512;PF01590;PF02518;PF08446; PF00400;PF04053;PF06957;PF23953; PF00665;PF14420;PF24764	-
+Dataset_4_Combined_Section_Nigri	OG0012845	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00636;PF14622	-
+Dataset_4_Combined_Section_Nigri	OG0012846	Shell	3/8	0/14	South_Africa	0.03636	AP1B1	AP-1 complex subunit beta-1	PF01602;PF12717	-
+Dataset_4_Combined_Section_Nigri	OG0012847	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF07687; PF07817	-
+Dataset_4_Combined_Section_Nigri	OG0012848	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00023;PF12796;PF13606;PF13637;PF13857	-
+Dataset_4_Combined_Section_Nigri	OG0012849	Shell	3/8	0/14	South_Africa	0.03636	GTR1; VMA1_2	GTP-binding protein gtr1; H(+)-transporting V1 sector ATPase subunit A	PF00006;PF22919; PF00043;PF13409;PF13410; PF02852	-
+Dataset_4_Combined_Section_Nigri	OG0012850	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	-	-
+Dataset_4_Combined_Section_Nigri	OG0012851	Shell	3/8	0/14	South_Africa	0.03636	OLE1_3; OLE1_4	stearoyl-CoA 9-desaturase	PF00173	-
+Dataset_4_Combined_Section_Nigri	OG0012852	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00009;PF00025; PF29418	-
+Dataset_4_Combined_Section_Nigri	OG0012853	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00443;PF02148; PF00454;PF02259;PF02260;PF08771;PF11865;PF23593;PF33180; PF04652;PF18097	-
+Dataset_4_Combined_Section_Nigri	OG0012854	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF10021	-
+Dataset_4_Combined_Section_Nigri	OG0012855	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF07690; PF07690;PF12832	-
+Dataset_4_Combined_Section_Nigri	OG0012856	Shell	3/8	0/14	South_Africa	0.03636	POB3	FACT complex subunit	PF03531;PF08512;PF17292;PF21103	-
+Dataset_4_Combined_Section_Nigri	OG0012857	Shell	3/8	0/14	South_Africa	0.03636	MIA40	Oxidoreductase	PF00324;PF13520; PF06747	-
+Dataset_4_Combined_Section_Nigri	OG0012858	Shell	3/8	0/14	South_Africa	0.03636	SUN1	Secreted beta-glucosidase sun1	PF00172;PF33242; PF03856;PF28790; PF23867;PF23868	-
+Dataset_4_Combined_Section_Nigri	OG0012859	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00687; PF02230; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012860	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00766;PF01012; PF12585	-
+Dataset_4_Combined_Section_Nigri	OG0012861	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	-	-
+Dataset_4_Combined_Section_Nigri	OG0012862	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00043;PF02798;PF13409;PF13410;PF13417;PF14497; PF01027	-
+Dataset_4_Combined_Section_Nigri	OG0012863	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00249;PF04433;PF13921;PF16495; PF01490;PF03222	-
+Dataset_4_Combined_Section_Nigri	OG0012864	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00106;PF13561; PF00561;PF12146;PF12697	-
+Dataset_4_Combined_Section_Nigri	OG0012865	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00083;PF07690; PF00583;PF13302; PF00650;PF03765	-
+Dataset_4_Combined_Section_Nigri	OG0012866	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00305; PF00565;PF00567	-
+Dataset_4_Combined_Section_Nigri	OG0012867	Shell	3/8	0/14	South_Africa	0.03636	-	tRNA-Arg	PF00923; PF01328	-
+Dataset_4_Combined_Section_Nigri	OG0012868	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00107;PF08240;PF13602; PF06417; PF27975	-
+Dataset_4_Combined_Section_Nigri	OG0012869	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00646;PF12937; PF01521; PF36366	-
+Dataset_4_Combined_Section_Nigri	OG0012870	Shell	3/8	0/14	South_Africa	0.03636	RPS14	ribosomal protein S14, S11	PF00411; PF09802; PF24054	-
+Dataset_4_Combined_Section_Nigri	OG0012871	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00326;PF38193;PF38303; PF12937;PF29466	-
+Dataset_4_Combined_Section_Nigri	OG0012872	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00806; PF01602;PF08752;PF16381; PF01765	-
+Dataset_4_Combined_Section_Nigri	OG0012873	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00172; PF04410; PF22384	-
+Dataset_4_Combined_Section_Nigri	OG0012874	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00248; PF03271; PF27751;PF29050	-
+Dataset_4_Combined_Section_Nigri	OG0012875	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00046;PF05920; PF22939;PF24883	-
+Dataset_4_Combined_Section_Nigri	OG0012876	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00328; PF04193; PF33403	-
+Dataset_4_Combined_Section_Nigri	OG0012877	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00023;PF12796;PF13637;PF13857;PF22939;PF24883	-
+Dataset_4_Combined_Section_Nigri	OG0012878	Shell	3/8	0/14	South_Africa	0.03636	YOS9	Protein OS-9	PF00226;PF28755; PF07915; PF08238	-
+Dataset_4_Combined_Section_Nigri	OG0012879	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00752;PF12246;PF12247; PF10241	-
+Dataset_4_Combined_Section_Nigri	OG0012880	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01425; PF04818;PF11526;PF21936;PF46052; PF07859;PF20434	-
+Dataset_4_Combined_Section_Nigri	OG0012881	Shell	3/8	0/14	South_Africa	0.03636	MRR1	Citrinin biosynthesis cluster MFS transporter mrr1	PF01025; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012882	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00106; PF00566;PF23436; PF00856	-
+Dataset_4_Combined_Section_Nigri	OG0012883	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00005;PF00385;PF24984;PF24987; PF03949; PF20684	-
+Dataset_4_Combined_Section_Nigri	OG0012884	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00285; PF00877; PF24866	-
+Dataset_4_Combined_Section_Nigri	OG0012885	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00069;PF07714;PF25421; PF00561;PF08840;PF12146;PF12697; PF03199;PF03917	-
+Dataset_4_Combined_Section_Nigri	OG0012886	Shell	3/8	0/14	South_Africa	0.03636	CRP15	40S ribosomal protein S7	PF00072;PF00512;PF00989;PF02518;PF08448;PF13426; PF01251; PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012887	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00083;PF07690; PF00995; PF09284;PF14683;PF14686	-
+Dataset_4_Combined_Section_Nigri	OG0012888	Shell	3/8	0/14	South_Africa	0.03636	MOB11	Maintenance of ploidy protein mob1	PF00018;PF03114;PF07653;PF14604; PF00106;PF08659;PF13561; PF03637	-
+Dataset_4_Combined_Section_Nigri	OG0012889	Shell	3/8	0/14	South_Africa	0.03636	LYS2	large subunit of alpha-aminoadipate reductase	PF00501;PF00550;PF00668;PF01073;PF01370;PF07993; PF14832	-
+Dataset_4_Combined_Section_Nigri	OG0012890	Shell	3/8	0/14	South_Africa	0.03636	-	tRNA-Ser	PF00226; PF01494;PF13813	-
+Dataset_4_Combined_Section_Nigri	OG0012891	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	-	-
+Dataset_4_Combined_Section_Nigri	OG0012892	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00856; PF07524	-
+Dataset_4_Combined_Section_Nigri	OG0012893	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF05091	-
+Dataset_4_Combined_Section_Nigri	OG0012894	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	-	-
+Dataset_4_Combined_Section_Nigri	OG0012895	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01535;PF12854;PF13041;PF13812;PF17177;PF23276;PF24603; PF07687	-
+Dataset_4_Combined_Section_Nigri	OG0012896	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00172	-
+Dataset_4_Combined_Section_Nigri	OG0012897	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF00076; PF00081;PF02777; PF00083;PF07690	-
+Dataset_4_Combined_Section_Nigri	OG0012898	Shell	3/8	0/14	South_Africa	0.03636	-	Hypothetical protein	PF01040	-
